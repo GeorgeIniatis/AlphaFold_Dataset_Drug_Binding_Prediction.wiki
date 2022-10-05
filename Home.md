@@ -9,6 +9,7 @@ These are usually sent before a meeting
 ## Other Files
 * [Research Journal](Research-Journal)
 * [Glossary](Glossary)
+* [Dissertation Notes](Dissertation-Notes)
 
 ## References Quick Access
 
