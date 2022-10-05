@@ -1,5 +1,5 @@
 ## Meeting Minutes
-This meeting mainly focussed on the project's structure and organisation 
+This meeting mainly focussed on the project's structure & organisation and some Q/A
 
 - Discussed about the project's structure and we agreed that the individual steps are flexible and will become more detailed as the project matures.
 - Agreed to use a similar organisation format as last year's project excluding the time log.
