@@ -1,0 +1,1 @@
+- Agreed that the problem the project is trying to solve is binary but the reality as everything in biology is much more complicated (Low & High binding etc)
