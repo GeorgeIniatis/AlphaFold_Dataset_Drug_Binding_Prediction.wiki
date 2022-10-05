@@ -1,1 +1,2 @@
 - Agreed that the problem the project is trying to solve is binary but the reality as everything in biology is much more complicated (Low & High binding etc)
+- Molecular docking. Possible area of future work. Not sustainable for high throughput rate which is what we are trying to accomplish. The project is trying to create a shortlist of positive matches between protein structures and drugs. This shortlist could then be used for molecular docking
