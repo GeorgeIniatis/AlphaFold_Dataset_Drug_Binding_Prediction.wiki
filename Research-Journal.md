@@ -13,19 +13,19 @@ This breakthrough allowed DeepMind to release protein structure predictions for 
 * [AlphaFold: a solution to a 50-year-old grand challenge in biology](https://www.deepmind.com/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology)
 
 ## Drug Binding
-Given that both proteins and drugs are chemically active molecules in the bloodstream it would make sense that they would interact in some way. That interaction usually takes the form of benign and reversible binding where both molecules move through the bloodstream interlocked together. The vast majority of drugs administered take this into account and make use of this process. The degree of a drug binding to a protein can enhance or diminish the drug's effectiveness and performance and as a rule of thumb drugs that are minimally protein bound tend to penetrate issue better rather than those that are highly bound. 
+Given that both proteins and drugs are chemically active molecules in the bloodstream it would make sense that they would interact in some way. That interaction usually takes the form of benign and reversible binding where both molecules move through the bloodstream interlocked together. The vast majority of drugs administered take this into account and make use of this process. The degree of how much a drug binds to a protein can enhance or diminish the drug's effectiveness and performance and as a rule of thumb drugs that are minimally protein bound tend to penetrate tissue better and are excreted much faster from the body rather than those that are highly bound. 
 
+Not a static process, yes or not, it is an ever changing process
 
 To simplify the problem we have decided to treat it as binary, a drug can bind itself to a protein or not, even though as mentioned the reality is much more complicated and nuanced than that, as anything dealing with the human body. A drug can be highly bound to a particular protein and less so to another but in the context of this project we would still consider the drug to binding to both proteins. This was chosen to simplify the problem we would be trying to solve as we felt trying to predict how much a drug binds to a particular protein would add uneccesary complexity that would be unproductive for the project. This could be the subject of future work that could build upon the findings of this project if deemed a success.
 
 Why are we trying to solve this problem?
 The protein binding of drugs as mentioned earlier can affect their distribution and effectiveness
 
-Not a static process, yes or not, it is an ever changing process
-
 ### References
 * [Protein binding: what does it mean?](https://pubmed.ncbi.nlm.nih.gov/2669380/)
 * [Protein binding of drugs](https://derangedphysiology.com/main/cicm-primary-exam/required-reading/pharmacokinetics/Chapter%20334/protein-binding-drugs)
+* [Drug Protein Binding](https://www.sciencedirect.com/topics/pharmacology-toxicology-and-pharmaceutical-science/protein-binding)
 
 ## Project Objectives
 This project aims to use all the predicted proteins' structures inside the human body to try an create a system that can predict whether a particular protein and a drug bind together or not.
