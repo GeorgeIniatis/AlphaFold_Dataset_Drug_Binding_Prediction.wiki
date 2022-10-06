@@ -17,7 +17,14 @@ Given that both proteins and drugs are chemically active molecules in the bloods
 
 Sudden changes in protein binding, usually caused when multiple drugs are being used together or in quick succession of one another and one of the drugs is more highly bound that the others, that instantaneously change the level of free drug concentration in one's bloodstream is frequently reported as a cause of adverse drug reactions. (**Is this needed?**)
 
+### Project Introduction
+
 To simplify the problem we have decided to treat it as binary, a drug can bind itself to a protein or not, even though as mentioned the reality is much more complicated and nuanced than that, as anything dealing with the human body. A drug can be highly bound to a particular protein and less so to another but in the context of this project we would still consider the drug to binding to both proteins. This was chosen to simplify the problem we would be trying to solve as we felt trying to predict how much a drug binds to a particular protein would add uneccesary complexity that would be unproductive for the project. This however, could be the subject of future work that could build upon the findings of this project if deemed succesfful.
+
+### Influencing Factors of Protein Binding
+* The more lipophilic, the ability to dissolve in fats, the higher protein binding we can usually expect, although this is not the case for all drugs.
+* Protein binding sites can attract specific drug families.
+* Generally speaking transports proteins have a higher possibility of binding not only drugs but also other molecules.
 
 ### References
 * [Protein binding: what does it mean?](https://pubmed.ncbi.nlm.nih.gov/2669380/)
