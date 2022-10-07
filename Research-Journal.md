@@ -51,7 +51,7 @@ DeepMind's AlphaFold AI system provided the first highly accurate and novel comp
 
 Discussing AlphaFold in detail is out of the scope of this project but we should mention that it is an incredibly complex state of the art system that directly predicts the 3D coordinates of all heavy atoms for a given protein just by using its amino acids sequence. We will not pretent that we understand completely how it works under the hood, but, what we call appreciate is its achievement and significance to the scientific community and the world as a whole. 
 
-
+## [Tunyasuvunakool et al. (Highly accurate protein structure prediction for the human proteome)](https://www.nature.com/articles/s41586-021-03828-1)
 
 <!--
 ### Summary
