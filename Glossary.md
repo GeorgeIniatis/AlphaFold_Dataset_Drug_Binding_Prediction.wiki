@@ -1,4 +1,5 @@
 - **Voxel**: In [3D computer graphics](https://en.wikipedia.org/wiki/3D_computer_graphics), a voxel represents a value on a [regular grid](https://en.wikipedia.org/wiki/Regular_grid) in [three-dimensional space](https://en.wikipedia.org/wiki/Three-dimensional_space). As with [pixels](https://en.wikipedia.org/wiki/Pixel) in a 2D [bitmap](https://en.wikipedia.org/wiki/Bitmap), voxels themselves do not typically have their position (i.e. [coordinates](https://en.wikipedia.org/wiki/Coordinate)) explicitly encoded with their values. Instead, [rendering](https://en.wikipedia.org/wiki/Rendering_(computer_graphics)) systems infer the position of a voxel based upon its position relative to other voxels
 - **Residue**: In biochemistry or molecular biology, a residue refers to a single unit that makes up a polymer, such as an amino acid in a polypeptide or protein. Example of usage: a polypeptide consisting of 5 amino acid residues.
 - **Peptide**: Peptides are short strings of amino acids, typically comprising 2–50 amino acids. Amino acids are also the building blocks of proteins, but proteins contain more. Peptides may be easier for the body to absorb than proteins because they are smaller and more broken down than proteins.
-- **Protein Data Bank (PDB)**
+- **PDB**: Protein Data Bank
+- **pLDDT**: Predicted Local Distance Difference Test
