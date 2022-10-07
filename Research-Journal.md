@@ -43,10 +43,12 @@ This project aims to use all the predicted proteins' structures inside the human
 
 **Why is a system neeed? Is manual verification expensive,time-consuming and inneficient?**
 
-<!--
-Literature Review
-## [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547)
+## [Jumper et al. (Highly accurate protein structure prediction with AlphaFold)](https://www.nature.com/articles/s41586-021-03819-2)
 
+Discussing AlphaFold in detail is out of the scope of this project
+
+
+<!--
 ### Summary
 
 ### Context
