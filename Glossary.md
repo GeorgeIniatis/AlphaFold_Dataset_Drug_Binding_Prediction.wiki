@@ -2,4 +2,4 @@
 - **Residue**: In biochemistry or molecular biology, a residue refers to a single unit that makes up a polymer, such as an amino acid in a polypeptide or protein. Example of usage: a polypeptide consisting of 5 amino acid residues.
 - **Peptide**: Peptides are short strings of amino acids, typically comprising 2–50 amino acids. Amino acids are also the building blocks of proteins, but proteins contain more. Peptides may be easier for the body to absorb than proteins because they are smaller and more broken down than proteins.
 - **PDB**: Protein Data Bank
-- **pLDDT**: Predicted Local Distance Difference Test
+- **pLDDT**: Predicted Local Distance Difference Test. This is a per-residue confidence metric ranging from 0 to 100 that estimates how well the prediction would agree with an experimental structure based on the local distance difference test Ca
