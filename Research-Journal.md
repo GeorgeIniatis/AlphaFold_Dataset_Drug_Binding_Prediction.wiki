@@ -53,7 +53,9 @@ Discussing AlphaFold in detail is out of the scope of this project but we should
 
 ## [Tunyasuvunakool et al. (Highly accurate protein structure prediction for the human proteome)](https://www.nature.com/articles/s41586-021-03828-1)
 
+The mapping out of previously unknown human protein structure can provide us with extremely useful information, allowing science to not only better understand biological processes but also create better targeted, and therefore more effective, interventions. However, after decades of work only 35% of the total number of human proteins have been mapped out, and of that fraction many of them are incomplete, covering only a fragment of the amino acids sequence. This is due to the fact that the experimental mapping out process is very time consuming and includes multiple hurdles that must be overcome, requiring sufficient purified and high quality quantities of the specific protein as well as highly specialised and expensive equipment.
 
+AlphaFold managed to increase that percentage to 98.5%, covering almost the entire human proteome, and includes a confidence score with 58% of the residues, of which 36% of all of them have a very high score, and 58% have a generally correct score. The confidence score called predicted local distance difference test (pLDDT) on a scale of 0 to 100, with 90 being the high accuracy cut off point and 70 being the generally correct cut off point. pLDDT estimates how closely the prediction given by AlphaFold match with that of the experimentally mapped out protein structure based on the local distance difference test Ca. Parts of the human proteome without a confidence score indicate areas of future research, however a fraction of them will be actual failures where an experimentally mapped out protein structure does exist but AlphaFold does not make a comparison using it.
 
 <!--
 ### Summary
