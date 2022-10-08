@@ -59,9 +59,9 @@ AlphaFold managed to increase that percentage to 98.5%, covering almost the enti
 
 ## [Lo et al. (Machine learning in chemoinformatics and drug discovery)](https://www.sciencedirect.com/science/article/pii/S1359644617304695)
 
-Chemoinformatics is an established discipline, embracing chemistry and computer science as its name suggests, focused on the extraction, processing and extrapolation of useful data from chemical structures.
+Chemoinformatics is a well established discipline, embracing chemistry and computer science as its name suggests, focused on the extraction, processing and extrapolation of useful data from chemical structures.
 
-With the rise of big data machine learning has become an invaluable and rapidly evolving tool to computer-aided drug discovery contrary to physical mathematical models like quantum chemistry or molecular dynamics simulations. Machine learning models are much more efficient and easily scalable to bigger datasets and they use pattern recognition algorithms to discover mathematical relationships between observed small molecules and extrapolate them to predict physical, chemical and biological properties of novel compounds.
+With the rapid rise of big data worldwide and in every field of science machine learning has become an invaluable and rapidly evolving tool to computer-aided drug discovery contrary to physical mathematical models like quantum chemistry or molecular dynamics simulations. Machine learning models are much more efficient and easily scalable to bigger datasets and they use pattern recognition algorithms to discover mathematical relationships between observed small molecules and extrapolate them to predict physical, chemical and biological properties of novel compounds.
 
 For example we might wish to optimise the chemical structure of a novel drug to improve its biological responses or binding affinity. Fifty years ago this problem would require multiple expensive, labor-internsive and time-consuming cycles of medicinal chemistry synthesis and analysis, but today machine learning techniques could be used to accurately predict, in silico, how specific chemical modifications to the drug could influence its biological behaviour, and then physical experiments could confirm its findings.
 
@@ -85,8 +85,10 @@ The general QSAR supervised modelling process includes the following modular ste
 2. Perform feature selection to figure out the ones holding the most predictive power and reduce the dimensionality of the feature vector making the training of your models faster
 3. Split your dataset into a training and a testing test. These are usually sensitivity, specificity, recall, accuracy and precision. For unbalanced datasets it is usually better to use something like AUC
 4. Decide what metrics you are going to use to evaluate the performance of your model
-4. Use the selected descriptors and metrics to train and cross-validate your ML model on the training set
-5. Test your model's predictive power on the holdout test set
+5. Use the selected descriptors and metrics to train and cross-validate your ML model on the training set
+6. Test your model's predictive power on the holdout test set
+7. Test your model against dummy models. Make sure that your model is better than choosing randomly 
+8. Try to make your model more interpretable. How does it reach its decisions? Are the decisions making sense?
 
 **Paper provides really good descriptors of ML models and supervised and unsupervised processes**
 
