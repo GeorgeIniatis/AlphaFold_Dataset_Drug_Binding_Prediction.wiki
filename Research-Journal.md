@@ -59,6 +59,12 @@ AlphaFold managed to increase that percentage to 98.5%, covering almost the enti
 
 ## [Lo et al. (Machine learning in chemoinformatics and drug discovery)](https://www.sciencedirect.com/science/article/pii/S1359644617304695)
 
+Chemoinformatics is an established discipline focused on the extraction, processing and extrapolation of useful data from chemical structures.
+
+With the rise of big data machine learning has become an invaluable and rapidly evolving tool to computer-aided drug discovery contrary to physical mathematical models like quantum chemistry or molecular dynamics simulations. Machine learning models are much more efficient and easily scalable to bigger datasets and they use pattern recognition algorithms to discover mathematical relationships between observed small molecules and extrapolate them to predict physical, chemical and biological properties of novel compounds.
+
+For example we might wish to optimise the chemical structure of novel drug to improve its biological responses or binding affinity. Fifty years ago this problem would require multiple expensive, labor-internsive and time-consuming cycles of medicinal chemistry synthesis and analysis, but today machine learning techniques could be used to accurately predict in silico how specific chemical modifications to the drug could influence its biological behaviour.
+
 <!--
 ### Summary
 
