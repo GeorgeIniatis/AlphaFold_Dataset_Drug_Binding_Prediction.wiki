@@ -78,6 +78,16 @@ Three-dimensional descriptors extract chemical features and information from 3D 
 
 Four-dimensional descriptors are an extension of 3D descriptors with the additions that at the same time they consider multiple structural confrontations.
 
+### QSAR Modelling Process
+
+The general QSAR supervised modelling process includes the following modular steps:
+1. Extract chemical descriptors from chemical structures and label them
+2. Perform feature selection to figure out the ones holding the most predictive power and reduce the dimensionality of the feature vector making the training of your models faster
+3. Split your dataset into a training and a testing test. These are usually sensitivity, specificity, recall, accuracy and precision. For unbalanced datasets it is usually better to use something like AUC
+4. Decide what metrics you are going to use to evaluate the performance of your model
+4. Use the selected descriptors and metrics to train and cross-validate your ML model on the training set
+5. Test your model's predictive power on the holdout test set
+
 **Paper provides really good descriptors of ML models and supervised and unsupervised processes**
 
 <!--
