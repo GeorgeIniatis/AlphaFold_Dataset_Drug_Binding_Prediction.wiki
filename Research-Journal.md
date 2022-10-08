@@ -59,11 +59,26 @@ AlphaFold managed to increase that percentage to 98.5%, covering almost the enti
 
 ## [Lo et al. (Machine learning in chemoinformatics and drug discovery)](https://www.sciencedirect.com/science/article/pii/S1359644617304695)
 
-Chemoinformatics is an established discipline focused on the extraction, processing and extrapolation of useful data from chemical structures.
+Chemoinformatics is an established discipline, embracing chemistry and computer science as its name suggests, focused on the extraction, processing and extrapolation of useful data from chemical structures.
 
 With the rise of big data machine learning has become an invaluable and rapidly evolving tool to computer-aided drug discovery contrary to physical mathematical models like quantum chemistry or molecular dynamics simulations. Machine learning models are much more efficient and easily scalable to bigger datasets and they use pattern recognition algorithms to discover mathematical relationships between observed small molecules and extrapolate them to predict physical, chemical and biological properties of novel compounds.
 
-For example we might wish to optimise the chemical structure of novel drug to improve its biological responses or binding affinity. Fifty years ago this problem would require multiple expensive, labor-internsive and time-consuming cycles of medicinal chemistry synthesis and analysis, but today machine learning techniques could be used to accurately predict in silico how specific chemical modifications to the drug could influence its biological behaviour.
+For example we might wish to optimise the chemical structure of a novel drug to improve its biological responses or binding affinity. Fifty years ago this problem would require multiple expensive, labor-internsive and time-consuming cycles of medicinal chemistry synthesis and analysis, but today machine learning techniques could be used to accurately predict, in silico, how specific chemical modifications to the drug could influence its biological behaviour, and then physical experiments could confirm its findings.
+
+### Chemical Descriptors
+
+Chemical descriptors are numerical features extracted from chemical structures that can be 1D, 2D, 3D and 4D
+
+One-dimensional descriptors although very simple to compute or extract do not contain a lot of contextual information on their own. They describe aggregate information such as atom counts, bond counts, fragment counts and molecular weight. As you can imagine multiple chemical structures can both have the same value for a common discriptor making the usage of just a single 1D descriptor close to meaningless. Therefore, they are usually expressed as feature vectors of multiple 1D descriptors or usually used together with descriptors of higher dimensionality.
+
+Two-dimensional descriptors are the most common type found in literature and include molecular profiles, topological indices and 2D autocorrelation descriptors. What differentiates them from 1D descriptors and makes them more useful is something called graph invariance, meaning that descriptor values are not affected by the renumbering of graph nodes.
+Commonly used software tools that compute them: Mal, DRAGON
+
+Three-dimensional descriptors extract chemical features and information from 3D coordinate representations and are considered to be the most sensitive to chemical structural differences. They include autocorrelation descriptors, quantum-chemical descriptors, substituent constants and surface:volume descriptors and they are useful in identifying distinct chemical scaffolds with similar binding activies, also known as 'scaffold hops'. However, one of their key limitations is the computational complexity of structure alignments added when performing QSAR analysis.
+
+Four-dimensional descriptors are an extension of 3D descriptors with the additions that at the same time they consider multiple structural confrontations.
+
+**Paper provides really good descriptors of ML models and supervised and unsupervised processes**
 
 <!--
 ### Summary
