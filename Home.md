@@ -6,6 +6,9 @@ Semester 1:
 ## Status Reports 
 These are usually sent before a meeting
 
+Semester 1:
+* [Report 1 (11/10/2022)](Report-1)
+
 ## Other Files
 * [Research Journal](Research-Journal)
 * [Glossary](Glossary)
