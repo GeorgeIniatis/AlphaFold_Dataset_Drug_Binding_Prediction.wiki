@@ -92,23 +92,41 @@ The general QSAR supervised modelling process includes the following modular ste
 
 **Paper provides really good descriptors of ML models and supervised and unsupervised processes**
 
-<!--
-### Summary
+## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
-### Context
+## Summary
 
-### Useful Information
+The performance of computational methods used to predict the function of a protein given its structure depends, as expected, on the methods used to represent that structure. Currently most methods rely on manually selected features based on expert knowledge about protein structure, however, these are generic and not optimised for the specific task at hand.
 
-### Contributions
+This paper presents a framework that used 3D convolutional neural networks (3DCNN) which automatically extracts task-specific features from the raw atom distribution, driven by supervised labels that define the classification goal. As a pilot study it made use of this framework to analyse local protein microenvironments surrounding the 20 amino acids, and predict the amino acids most compatible with environments within a protein structure. 
 
-### Related Work
+The proposed framework achieved a two-fold accuracy increase compared to models that use manually selected features, suggesting that it is well suited for the analysis of protein microenvironments and potentially useful for other protein structural analyses.
 
-### Methods
+## Background
 
-### Outcomes
+Protein sites are microenvironments within a protein that have specific structural or functional roles and are defined by their 3D locations and local neighborhoods. A key to protein engineering is the understanding of how the arrangement of amino acids creates structural and functional characteristics within protein sites. The determination of the role of each individual amino acid can help modify protein functions, with methods such as site-directed mutagenesis that alter the functional properties of a targeted protein, without the need for experimental mutation analysis which are time-consuming and labour-intensive.
 
-### Conclusions
--->
+The increase in protein structural data now allows for data-driven approaches, however, an important aspect of these approaches is deciding how to efficiently represent protein structural information. A good representation that captures almost most of the important features will lead to a highly-predictive machine learning model while a poor one will most likely lead to a noisy distribution with no underlying patterns discovered by the model.
+
+## Manually Selected Features
+
+Features based on protein stability and chemical composition such as residue type, mobility, polarity and sequence conservation. These are useful in describing the neighborhood of catalytic residues.
+
+The FEATURE program represents protein microenvironments using 80 physiochemical properties. The properties range from low-level type such as atom type or the presence of residues to higher-level features such as secondary structure, hydrophobicity and solven accessibility. 
+
+Time-consuming
+Labour-intensive
+Not optimal
+Each biological question depends on a different set of protein properties and no single set can encode all the critical information for all questions.
+FEATURE calculates both discrete and continuous features  which can be challenging for ML algorithms
+
+## Using DL-Extracted Features
+
+Protein microenvrionments are represented as four atom channels in 20 A box around a central location within a protein microenvironment
+The algorithm can discover arbitraty features that are most useful for solving the problem at hand.
+
+
+
 
 
 
