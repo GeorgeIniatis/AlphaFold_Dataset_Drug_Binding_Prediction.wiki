@@ -1,5 +1,5 @@
 ## What Are Proteins & AlphaFold Breakthrough
-Proteins are large complex molecules that are essential to every biological process in every living thing. They help the body move oxygen around the body, move our muscles and protect the body from disease. They are made from a combination of amino acids and the interactions between these chains of amino acids make the protein fold. Each amino acids sequence usually maps 1-to-1 to a 3D structure and that 3D structure defines what the protein does and how it works. If a protein is misfoled this can lead to diseases such as Alzheimer's and Parkinson's. There are 10^300 ways to fold a protein given its amino acids sequence, an almost impossible to solve problem known as the "Protein Folding Problem", a problem that scientists around the world have been trying to solve for the past 50 years, a problem that natures solves in milliseconds inside our own bodies daily effortlessly, also known as Levinthal’s paradox. 
+Proteins are large complex molecules that are essential to every biological process in every living thing. They help with blood-circulation, muscle movement and defending our bodies from diseases. They are made from a combination of amino acids and the interactions between these chains of amino acids make the protein fold. Each amino acids sequence usually maps 1-to-1 to a 3D structure and that 3D structure defines what the protein does and how it works. If a protein is misfoled this can lead to diseases such as Alzheimer's and Parkinson's. There are 10^300 ways to fold a protein given its amino acids sequence, an almost impossible to solve problem known as the "Protein Folding Problem", a problem that scientists around the world have been trying to solve for the past 50 years, a problem that natures solves in milliseconds inside our own bodies daily effortlessly, also known as Levinthal’s paradox. 
 
 We are aware of 200 million proteins and the number keeps increasing but we only know the exact 3D shape of a very small minority of these, roughly 170,000. Manually mapping these proteins using state of the art methods such as X-Ray crystalography (X-Ray crystalography costs 120,000 and takes 1 year), and nuclear magnetic resonance is costly (How costly?), time-consuming (How time-consuming?), and rely on extensive trial and error, making them extremely inefficient. Naturally scientists around the world wanted to create a system that would be able to predict a protein's 3D structure just by its amino acids makeup. This is what DeepMind solved through the creation of an AI system called AlphaFold trained on the known sequences and structures of the manually mapped out proteins. AlphaFold achieved a median global distance test (GDT) score of 92.4 at CASP14, the global competition about the prediction of correct proteins structures by using its amino acids makeup, essentially achieving similiar performance, if not better in some cases, to that of a researcher painstaking manually mapping out a protein. AlphaFold was recognised as the solution to the challenge set out by CASP (**Could be removed**).
 
@@ -129,5 +129,29 @@ The algorithm can discover arbitraty features that are most useful for solving t
 
 ## [Gligorijević et al. (Structure-based protein function prediction using graph convolutional networks)](https://www.nature.com/articles/s41467-021-23303-9)
 
+### Summary
+
+Graph Convolutional Network called DeepFRI that predicts the function of proteins by using features extracted by a protein language model and protein structures. It outperforms leading sequence-based CNN, scales to current sequence repositories, has de-noising abilities and its performance drops only slightly when experimental protein structures are replaced by protein model.
+
+Its high performance was confirmed by annotating structures from the PDF and SWISS-MODEL.
+
+The model has a two-stage architecture that uses as inputs the protein structure and a pre-trained amino acid sequence. 
+The pre-trained amino acid sequence is derived from a task-agnostic language model. Such models have been shown in the past to increase classification performance in natural language processing and biological problems.
+
+**Results & Methods sections for model info**
+
+### 3D CNN vs GCN
+
+3D CNNs used to extract features from protein structure demonstrated the usefulness of these features, the storing and processing of high resolution 3D structures is not memory efficient as most 3D space is empty. In contrast, GCNs, overcome these drawbacks by generalising convolutional operations on mow efficient graph-like molecular representations, having shown vast success to problems such as the prediction of biochemical activity of drugs and the prediction of interfaces between pairs of proteins.
+
+### Discussion
+
+Model described uses both amino acid sequences and contact map representation of 3D structures
 
 
+
+
+### Other Notes
+Some functional protein regions are disordered.
+Agrees that manually-engineered features from text, amino acid sequence, biological networks, and protein structure are difficult to obtain for proteins with limited information.
+Methods discussed applicable to unknown/new proteins with limited network data.
