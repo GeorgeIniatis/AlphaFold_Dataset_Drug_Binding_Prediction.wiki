@@ -153,5 +153,7 @@ Model described uses both amino acid sequences and contact map representation of
 
 ### Other Notes
 Some functional protein regions are disordered.
+
 Agrees that manually-engineered features from text, amino acid sequence, biological networks, and protein structure are difficult to obtain for proteins with limited information.
+
 Methods discussed applicable to unknown/new proteins with limited network data.
