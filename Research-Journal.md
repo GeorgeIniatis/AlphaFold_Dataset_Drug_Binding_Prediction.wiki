@@ -94,7 +94,7 @@ The general QSAR supervised modelling process includes the following modular ste
 
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
-## Summary
+### Summary
 
 The performance of computational methods used to predict the function of a protein given its structure depends, as expected, on the methods used to represent that structure. Currently most methods rely on manually selected features based on expert knowledge about protein structure, however, these are generic and not optimised for the specific task at hand.
 
@@ -102,13 +102,13 @@ This paper presents a framework that used 3D convolutional neural networks (3DCN
 
 The proposed framework achieved a two-fold accuracy increase compared to models that use manually selected features, suggesting that it is well suited for the analysis of protein microenvironments and potentially useful for other protein structural analyses.
 
-## Background
+### Background
 
 Protein sites are microenvironments within a protein that have specific structural or functional roles and are defined by their 3D locations and local neighborhoods. A key to protein engineering is the understanding of how the arrangement of amino acids creates structural and functional characteristics within protein sites. The determination of the role of each individual amino acid can help modify protein functions, with methods such as site-directed mutagenesis that alter the functional properties of a targeted protein, without the need for experimental mutation analysis which are time-consuming and labour-intensive.
 
 The increase in protein structural data now allows for data-driven approaches, however, an important aspect of these approaches is deciding how to efficiently represent protein structural information. A good representation that captures almost most of the important features will lead to a highly-predictive machine learning model while a poor one will most likely lead to a noisy distribution with no underlying patterns discovered by the model.
 
-## Manually Selected Features
+### Manually Selected Features
 
 Features based on protein stability and chemical composition such as residue type, mobility, polarity and sequence conservation. These are useful in describing the neighborhood of catalytic residues.
 
@@ -120,13 +120,14 @@ Not optimal
 Each biological question depends on a different set of protein properties and no single set can encode all the critical information for all questions.
 FEATURE calculates both discrete and continuous features  which can be challenging for ML algorithms
 
-## Using DL-Extracted Features
+### Using DL-Extracted Features
 
 Protein microenvrionments are represented as four atom channels in 20 A box around a central location within a protein microenvironment
 The algorithm can discover arbitraty features that are most useful for solving the problem at hand.
 
 **This process seems a bit too complicated for my project. Could be worth revisiting at a later stage.**
 
+## [Gligorijević et al. (Structure-based protein function prediction using graph convolutional networks)](https://www.nature.com/articles/s41467-021-23303-9)
 
 
 
