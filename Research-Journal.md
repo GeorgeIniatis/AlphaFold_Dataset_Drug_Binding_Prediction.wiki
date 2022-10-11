@@ -125,7 +125,7 @@ FEATURE calculates both discrete and continuous features  which can be challengi
 Protein microenvrionments are represented as four atom channels in 20 A box around a central location within a protein microenvironment
 The algorithm can discover arbitraty features that are most useful for solving the problem at hand.
 
-
+**This process seems a bit too complicated for my project. Could be worth revisiting at a later stage.**
 
 
 
