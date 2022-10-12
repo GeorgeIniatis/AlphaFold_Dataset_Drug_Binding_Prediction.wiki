@@ -3,3 +3,4 @@
 - **Peptide**: Peptides are short strings of amino acids, typically comprising 2–50 amino acids. Amino acids are also the building blocks of proteins, but proteins contain more. Peptides may be easier for the body to absorb than proteins because they are smaller and more broken down than proteins.
 - **PDB**: Protein Data Bank
 - **pLDDT**: Predicted Local Distance Difference Test. This is a per-residue confidence metric ranging from 0 to 100 that estimates how well the prediction would agree with an experimental structure based on the local distance difference test Ca
+- **Ligand**: The small molecule (e.g. the drug) is often called a ligand, and then the whole process is ligand binding.
