@@ -43,6 +43,12 @@ This project aims to use all the predicted proteins' structures inside the human
 
 **Why is a system neeed? Is manual verification expensive,time-consuming and inneficient?**
 
+## Nature Of The Problem
+
+Multiple past QSAR studies discussing drug binding focussed on the deactivation of just a single protein that they deemed important enough and oftentimes they would not even take into account the protein's information, purely focus on the drug molecules and their descriptors. However, this is not what we aimed to do in this study. Our aim was to create a general protein-drug binding prediction approach, meaning testing multiple proteins against many different drugs, which meant taking into account the protein information to make our predictions.
+
+We need to find common patterns between proteins that bind to the same drug
+
 ## [Jumper et al. (Highly accurate protein structure prediction with AlphaFold)](https://www.nature.com/articles/s41586-021-03819-2)
 
 Proteins are essential to all living beings and understanding their structure can help us understand their function. Even though roughly 100,000 of these proteins have been painstakingly mapped out around the world, they represent just but a small fraction of the billions of known protein sequences known to science. These manual methods are expensive, time-consuming and require state of the art equipment making them extremenly inefficient. An accurate computational approach was needed to overcome these problems. This approach would involve a system that could predict a protein's 3D structure just by looking at its amino acids sequence, a challenge known as the "Protein Folding Problem" that had been an open research question for the past 50 years.
