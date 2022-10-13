@@ -114,18 +114,55 @@ The general QSAR supervised modelling process includes the following modular ste
 
 Drug target interactions (DTIs) play a very important role in drug discovery and pharmacology, but currently the experimental determination of these interactions with methods such as fluorescence assays, is limited due to funding and the difficulty of purifying proteins. Unwanted or unexpected DTIs could cause severe side effects, therefore, the creation of a system that can confidently predict whether a drug and a protein bind together, and how much, could be crucial for medicinal chemistry and drug development.
 
+### Models & Outcome
 This study trained two in silico machine learning (ML) models, one based on a support vector machine (SVM), and the other on random forest (RF), using 1589 drug molecular descriptors and 1080 protein sequence descriptors of 9948 ligand-protein pairs to predict DTIs quantified by Ki values.
 
 SVM achieved an R2 score of 0.6079 on the test set and the RF a score of 0.6267
 
+### Important Features
 2D autocorrelations, topological charge indices and 3D-MoRSE descriptors of compounds
 Autocorrelation descriptors, amphilic pseudi-amino acid composition of proteins were found to be the most important for Ki predictions
 
+### Different Approaches
 Computational approaches for DTI prediction are divided into two categories, ligand-based and receptor-based approaches. Ligand-based methods are the most widely used and include QSAR and similarity search-based approaches. Receptor-based approach such as reverse docking try to predict the preferred conformation and binding stregnth of a compound to a protein pocket. They are used when the 3D structure of a protein is mapped and large quantities of data are present. However, such methods are not accurate if the 3D structure of a protein is unknown, but this could be overcome with predicted 3D protein structures.
 
 A drug's ability to affect a protein target is related to the drug-target affinity, called Ki value, and is determined by the drug and protein structures. The Ki value is the inhibition constant for a drug to bind to a particular protein under certain experimental conditions. For example, drug binding to a receptor with high Ki would imply low binding affinity and vice versa.
 
+### Datasets
 
+* The ligand and target dataset with known binding affinity was collected from Psychoactive Drug Screening Program Ki Database [(Link)](https://pdsp.unc.edu/databases/kidb.php)
+* Some drugs and proteins were removed when descriptors could not be extracted from them
+* Repeating Ki values over 70, such as 1000nM and 10000nM that potentially represent censored data, were removed.70 was chosen as the threshold to keep as much data as possible while at the same time removing as much of the censored data.
+* The dataset consisted of 9948 ligand-target Ki pairs. 2003 ligands and 209 targets were without redundancy in this dataset and were used as the benchmark
+
+### Descriptors Calculation
+
+Ligand structures were collected from PubChem, DrugBank and ChemSpider databases
+Protein sequences were collected from the UniProt database
+
+The drug molecular descriptors were calculated by [DRAGON](http://www.talete.mi.it/products/dragon_description.htm)
+The protein sequence descriptors were calculated by [PROFEAT](https://bidd.group/html/prof/manual/manual.htm) **Seems to be inactive**
+
+**All descriptors were prescaled to the range of -1 to 1 while the Ki data were transformed to log2(Ki) for modelling**
+
+**Figure 1 summarises the process**
+
+### Model Validation & Performance Comparison
+* Cross-Validation of 5 to optimise parameters
+* Training and holdout test set used
+* R2 and MSE scores were calculated
+* The models were compared using something called an F-test. If an F-test score >0.05 then the difference is not significant and the performance of the two models compared is very similar
+
+### Classification vs Regression
+
+The accuracy of classifiers will be influenced by the threshold used to separate the two classes. For different proteins the definition of a successful binding might vary. Regression models can address these problems.
+
+The quality of any model depends heavily on the representation of the object features, features selection and the application of statistical approaches
+
+### Model Interpretability
+
+SVM generates block box models that do not have the ability to explain, in an understandable manner, the process of how an output was reached.
+RF on the other hand provides the relative importance of each feature which can be useful in guiding the computer-aided drug design and assessing drug potential prior to synthesis
 
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
