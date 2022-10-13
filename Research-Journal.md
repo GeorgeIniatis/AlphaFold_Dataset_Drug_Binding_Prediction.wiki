@@ -110,6 +110,23 @@ The general QSAR supervised modelling process includes the following modular ste
 
 **Paper provides really good descriptors of ML models and supervised and unsupervised processes**
 
+## [Shar et al. (Pred-binding: large-scale protein–ligand binding affinity prediction)](https://www.tandfonline.com/doi/full/10.3109/14756366.2016.1144594)
+
+Drug target interactions (DTIs) play a very important role in drug discovery and pharmacology, but currently the experimental determination of these interactions with methods such as fluorescence assays, is limited due to funding and the difficulty of purifying proteins. Unwanted or unexpected DTIs could cause severe side effects, therefore, the creation of a system that can confidently predict whether a drug and a protein bind together, and how much, could be crucial for medicinal chemistry and drug development.
+
+This study trained two in silico machine learning (ML) models, one based on a support vector machine (SVM), and the other on random forest (RF), using 1589 drug molecular descriptors and 1080 protein sequence descriptors of 9948 ligand-protein pairs to predict DTIs quantified by Ki values.
+
+SVM achieved an R2 score of 0.6079 on the test set and the RF a score of 0.6267
+
+2D autocorrelations, topological charge indices and 3D-MoRSE descriptors of compounds
+Autocorrelation descriptors, amphilic pseudi-amino acid composition of proteins were found to be the most important for Ki predictions
+
+Computational approaches for DTI prediction are divided into two categories, ligand-based and receptor-based approaches. Ligand-based methods are the most widely used and include QSAR and similarity search-based approaches. Receptor-based approach such as reverse docking try to predict the preferred conformation and binding stregnth of a compound to a protein pocket. They are used when the 3D structure of a protein is mapped and large quantities of data are present. However, such methods are not accurate if the 3D structure of a protein is unknown, but this could be overcome with predicted 3D protein structures.
+
+A drug's ability to affect a protein target is related to the drug-target affinity, called Ki value, and is determined by the drug and protein structures. The Ki value is the inhibition constant for a drug to bind to a particular protein under certain experimental conditions. For example, drug binding to a receptor with high Ki would imply low binding affinity and vice versa.
+
+
+
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
 ### Summary
