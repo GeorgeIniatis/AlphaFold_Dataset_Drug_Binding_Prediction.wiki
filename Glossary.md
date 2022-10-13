@@ -4,3 +4,4 @@
 - **PDB**: Protein Data Bank
 - **pLDDT**: Predicted Local Distance Difference Test. This is a per-residue confidence metric ranging from 0 to 100 that estimates how well the prediction would agree with an experimental structure based on the local distance difference test Ca
 - **Ligand**: The small molecule (e.g. the drug) is often called a ligand, and then the whole process is ligand binding.
+- **Protein Drug Bining == Protein-Ligand Binding == Drug Target Interactions**
