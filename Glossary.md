@@ -7,3 +7,4 @@
 - **Protein Drug Binding == Protein-Ligand Binding == Drug Target Interactions**
 - **In Silico**: In biology and other experimental sciences, an in silico experiment is one performed on computer or via computer simulation
 - **In Vitro**: In vitro (meaning in glass, or in the glass) studies are performed with microorganisms, cells, or biological molecules outside their normal biological context
+- **QSAR**: Quantitative structure-activity relationships
