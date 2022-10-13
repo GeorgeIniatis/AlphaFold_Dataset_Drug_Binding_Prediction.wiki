@@ -49,6 +49,18 @@ Multiple past QSAR studies discussing drug binding focussed on the deactivation 
 
 We need to find common patterns between proteins that bind to the same drug
 
+## Central Dogma of Molecular Biology
+
+Cells synthesise proteins by using DNA segments. These DNA segments that encode a particular protein are called genes. Genes are then converted into mRNA through a process called transcription and finally into a protein by a process called translation.
+
+Obviously this is an oversimplication of the whole process but nevertheless still a good overview to make things clearer.
+
+DNA copies itself. This is called replication
+DNA -> mRNA transcription
+RNA -> Protein translation
+
+DNA -> mRNA -> Proteins
+
 ## [Jumper et al. (Highly accurate protein structure prediction with AlphaFold)](https://www.nature.com/articles/s41586-021-03819-2)
 
 Proteins are essential to all living beings and understanding their structure can help us understand their function. Even though roughly 100,000 of these proteins have been painstakingly mapped out around the world, they represent just but a small fraction of the billions of known protein sequences known to science. These manual methods are expensive, time-consuming and require state of the art equipment making them extremenly inefficient. An accurate computational approach was needed to overcome these problems. This approach would involve a system that could predict a protein's 3D structure just by looking at its amino acids sequence, a challenge known as the "Protein Folding Problem" that had been an open research question for the past 50 years.
