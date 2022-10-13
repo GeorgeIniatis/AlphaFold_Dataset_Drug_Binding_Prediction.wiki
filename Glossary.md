@@ -5,3 +5,5 @@
 - **pLDDT**: Predicted Local Distance Difference Test. This is a per-residue confidence metric ranging from 0 to 100 that estimates how well the prediction would agree with an experimental structure based on the local distance difference test Ca
 - **Ligand**: The small molecule (e.g. the drug) is often called a ligand, and then the whole process is ligand binding.
 - **Protein Drug Binding == Protein-Ligand Binding == Drug Target Interactions**
+- **In Silico**: In biology and other experimental sciences, an in silico experiment is one performed on computer or via computer simulation
+- **In Vitro**: In vitro (meaning in glass, or in the glass) studies are performed with microorganisms, cells, or biological molecules outside their normal biological context
