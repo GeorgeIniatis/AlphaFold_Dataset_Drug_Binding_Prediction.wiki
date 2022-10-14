@@ -220,7 +220,7 @@ It also provides a user-friendly webpage for people without any programming know
 
 Six individual descriptor-sets and four combination sets were evaluated
 
-No overwhelmingly favourable choice certain trends were found. The combination-sets tend to give slightly but consistently higher MCC values and thus overall best performance. 3/4 combination-sets show slightly better performance compared to one out of six individual descriptor-sets
+No overwhelmingly favourable choice certain trends were found. The combination-sets tend to give slightly but consistently higher MCC values and thus overall best performance.
 
 Concluded that the currently used descriptor-sets are generally useful and combinations of them, using standard feature selection procedures, may offer enhanced predictive performance.
 
