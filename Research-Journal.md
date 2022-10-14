@@ -141,6 +141,7 @@ Ligand structures were collected from PubChem, DrugBank and ChemSpider databases
 Protein sequences were collected from the UniProt database
 
 The drug molecular descriptors were calculated by [DRAGON](http://www.talete.mi.it/products/dragon_description.htm)
+
 The protein sequence descriptors were calculated by [PROFEAT](https://bidd.group/html/prof/manual/manual.htm) **Seems to be inactive**
 
 **All descriptors were prescaled to the range of -1 to 1 while the Ki data were transformed to log2(Ki) for modelling**
