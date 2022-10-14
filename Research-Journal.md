@@ -204,6 +204,18 @@ These results indicate that the proposed model can effectively predict the relat
 
 **Table 6 shows the results**
 
+## [Xiao et al. (protr/ProtrWeb: R package and web server for generating various numerical representation schemes of protein sequences)](https://pubmed.ncbi.nlm.nih.gov/25619996/)
+
+Structural and physiochemical descriptors calculated from amino acids sequences are widely used in protein-related machine learning research approaches such as the prediction of structural and functional classes and protein-protein interactions. The type of descriptors chosen, the numerical representation that encodes the amino acids sequence, is a critical step and can significantly affect the predictive performance of the models a study is trying to train.
+
+Past web servers and stand-alone programs like PROFEAT and PseAAC trying to calculate these descriptors were often limited in the number of descriptors they were providing, not flexibile and difficult to integrate into the machine learning pipeline.
+
+Protr on the other hand is a thorough package, written in R, that generates various numerical representations of proteins and peptides from amino acid sequences, calculating 8 descriptor groups composed of 22 types of commonly used descriptors that include roughly 22700 descriptor values. The package also allows users to create custom descriptors, calculate similarity scores between pairs of proteins and containso helper functions like loading amino acid sequences from FASTA and PDF files, batch downloading from UniProt, amino acid type sanity check and a few others.
+
+It also provides a user-friendly webpage for people without any programming knowledge, allowing them to calculate the most common descriptors for an amino acids sequence and save them to a CSV file.
+
+**Table 1 shows all the descriptors calculated by Potr**
+
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
 ### Summary
