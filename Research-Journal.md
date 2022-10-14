@@ -120,8 +120,8 @@ This study trained two in silico machine learning (ML) models, one based on a su
 SVM achieved an R2 score of 0.6079 on the test set and the RF a score of 0.6267
 
 ### Important Features
-2D autocorrelations, topological charge indices and 3D-MoRSE descriptors of compounds
-Autocorrelation descriptors, amphilic pseudi-amino acid composition of proteins were found to be the most important for Ki predictions
+* 2D autocorrelations, topological charge indices and 3D-MoRSE descriptors of compounds
+* Autocorrelation descriptors, amphilic pseudi-amino acid composition of proteins were found to be the most important for Ki predictions
 
 ### Different Approaches
 Computational approaches for DTI prediction are divided into two categories, ligand-based and receptor-based approaches. Ligand-based methods are the most widely used and include QSAR and similarity search-based approaches. Receptor-based approach such as reverse docking try to predict the preferred conformation and binding stregnth of a compound to a protein pocket. They are used when the 3D structure of a protein is mapped and large quantities of data are present. However, such methods are not accurate if the 3D structure of a protein is unknown, but this could be overcome with predicted 3D protein structures.
@@ -164,6 +164,45 @@ The quality of any model depends heavily on the representation of the object fea
 
 SVM generates block box models that do not have the ability to explain, in an understandable manner, the process of how an output was reached.
 RF on the other hand provides the relative importance of each feature which can be useful in guiding the computer-aided drug design and assessing drug potential prior to synthesis
+
+## [Wang et al. (Incorporating chemical sub-structures and protein evolutionary information for inferring drug-target interactions)](https://www.nature.com/articles/s41598-020-62891-2#Sec14)
+
+DTIs identification is time-consuming and expensive making it critical to develop in silico models that can supplement the biological experiments.
+
+Position-Speficic Scoring Matrix (PSSM) was used to convert the protein sequence into numerical descriptors containing biological evolutionary information and then the Discrete Cosine Transform (DCT) algorithm was used to extract the hidden features and integrate them with the chemical sub-structures descriptors, fingerprints extracted from PubChem. These features were then passed into a Rotation Forest (RF) model.
+
+"In this method, the frequency of amino acid occurrences at different positions in multiple sequence comparisons is counted, and the conservative regions related to sequence evolution are found according to their probability distribution. Thus, similar parts between different sequences are found to infer their structural and functional similarities. The descriptors extracted by this method can not only reflect the position information of amino acids in the sequence, but also reflect the effects of mutations in amino acid sites during sequence evolution. Specifically, we firstly transform the protein sequence into numerical matrix that carries the information of biological evolution. Secondly, using Discrete Cosine Transform algorithm to extract its feature and combined with the corresponding chemical sub-structures as the feature vector"
+
+The molecular fingerprints of chemical sub-structures can effectively capture the molecular information of drugs. Each molecular sub-structure was mapped to a fingerprint and into a corresponding boolean vector.  If a molecule contains a molecular sub-structure a value of 1 is assigned to the corresponding bit in the vector or a 0 otherwise. Even though this method splits the molecule into individual fragments, it still retains the entire structure of the drug molecule. The drug fingerprints used in this study were derived from PubChem and contain 881 molecular sub-structures, making the drug molecular descriptor used in this study a 881-dimensional vector.
+
+**Figure 1 clearly shows the process**
+
+### Datasets
+
+Used the data of [Yamanishi et al.](https://academic.oup.com/bioinformatics/article/24/13/i232/231871?login=false) [(Actual data)](http://web.kuicr.kyoto-u.ac.jp/supp/yoshi/drugtarget/)
+
+This data was divided into four datasets including Enzymes, Ion Channels, GPCRs and Nuclear Receptors. The Enzymes dataset contains 445 drugs, 664 target proteins, and experimentally verified 2926 pairs of DTIs; The Ion Channels dataset contains 210 drugs, 204 target proteins, and experimentally verified 1476 pairs of DTIs; The GPCRs dataset contains 223 drugs, 95 target proteins, and experimentally verified 635 pairs of DTIs; The Nuclear Receptors dataset contains 54 drugs, 26 target proteins, and experimentally verified 90 pairs of DTIs
+
+5-Fold Cross Validation was used
+
+Accuracy, Sensitivity, Precision and MCC were used as metrics
+
+**Table 2 shows the CV results**
+
+### Comparison With Other Models
+
+Evaluated the model by comparing it to other state of the art models using the same datasets.
+
+Performed hypothesis testing with the null hypothesis being that there is no significant difference between the proposed model an the comparison ones. The returned p-value was 0.044 leading to the rejection of the null hypothesis.
+
+**Table 5 shows the results**
+
+### Case Studies
+
+8/10 top drug-target paris with the highest prediction scores were confirmed by the SuperTarget dataset.
+These results indicate that the proposed model can effectively predict the relationship between drugs and targets, providing reliable candidates for biological experiments
+
+**Table 6 shows the results**
 
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
