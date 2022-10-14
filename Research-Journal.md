@@ -216,6 +216,20 @@ It also provides a user-friendly webpage for people without any programming know
 
 **Table 1 shows all the descriptors calculated by Potr**
 
+## [Ong et al. (Efficacy of different protein descriptors in predicting protein functional families)](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-300#Tab1)
+
+Six individual descriptor-sets and four combination sets were evaluated
+
+No overwhelmingly favourable choice certain trends were found. The combination-sets tend to give slightly but consistently higher MCC values and thus overall best performance. 3/4 combination-sets show slightly better performance compared to one out of six individual descriptor-sets
+
+Concluded that the currently used descriptor-sets are generally useful and combinations of them, using standard feature selection procedures, may offer enhanced predictive performance.
+
+### Datasets
+
+They were obtained from SwissProt, except for TC8.A which was acquired from the Transport Classification Database (TCDB)
+
+**Table 1 shows all the descriptors tested**
+
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
 ### Summary
