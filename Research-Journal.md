@@ -253,8 +253,11 @@ Features based on protein stability and chemical composition such as residue typ
 The FEATURE program represents protein microenvironments using 80 physiochemical properties. The properties range from low-level type such as atom type or the presence of residues to higher-level features such as secondary structure, hydrophobicity and solven accessibility. 
 
 Time-consuming
+
 Labour-intensive
+
 Not optimal
+
 Each biological question depends on a different set of protein properties and no single set can encode all the critical information for all questions.
 FEATURE calculates both discrete and continuous features  which can be challenging for ML algorithms
 
