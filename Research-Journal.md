@@ -230,6 +230,15 @@ They were obtained from SwissProt, except for TC8.A which was acquired from the 
 
 **Table 1 shows all the descriptors tested**
 
+## [Jiang et al. (Drug–target affinity prediction using graph neural network and contact maps)](https://pubs.rsc.org/en/content/articlelanding/2020/ra/d0ra02297g)
+
+Drug-Target Affinity (DTA) prediction is one of the most important steps of computer-aided drug design and the introduction of highly accurate deep learning models could speed up drug development and reduce resource consumption.
+
+Used the structural infromation of molecules and proteins, creating two different graphs, that were then fed into a Graph Neural Network to obtain their representations. A method called DGraphDTA was then used to make DTA predictions.
+The protein graph was constructed by predicting the protein's contact map from its sequence.
+
+The method proposed by this study has strong robustness and generalisability
+
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
 ### Summary
