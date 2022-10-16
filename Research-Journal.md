@@ -246,13 +246,28 @@ Examples of regression models: DeepDTA (Created 2 benchmark datasets), WideDTA (
 
 Graph Neural Networks (GNN) have been widely used in various reseach fields to solve different problems. A graph made of nodes and edges, irrespective of its size, is passed as the input to the GNN, providing a flexible format to extract in-depth information.
 
-Proteins contain a large number of atoms making the structure of a graph constructed with the atoms as the nodes very large and the cost of training very high.
-If the protein residues are used as the graph nodes then the constructed graph would be a long chain linked by peptide bonds, which cannot be regarded as a graph for calculation
+Proteins contain a large number of atoms making the structure of a graph constructed with the atoms as the nodes very large and the cost of training very high. If the protein residues are used as the graph nodes then the constructed graph would be a long chain linked by peptide bonds, which cannot be regarded as a graph for calculation
 
-This paper used the structural infromation of molecules and proteins, creating two different graphs, that were then fed into a Graph Neural Network to obtain their representations. A method called DGraphDTA was then used to make DTA predictions.
+### Methods
+
+This paper used the structural infromation of molecules and proteins, creating two different graphs, that were then fed into a Graph Neural Network to obtain their representations. A method called DGraphDTA was then used to concanetate them and make DTA predictions.
 The protein graph was constructed by predicting the protein's contact map from its sequence, using a method called Pconsc4. The contact map is a 2D representation, usually a matrix, of a protein's 3D structure and can be passed directly to a GNN as it is an adjacency matrix.
 
+More formally the contact map of a protein sequence with lenth L is a matrix M with L rows and L columns where each element Mij indicates whether the correpsonding residue pair, residue i and residue j, are in contact or not, i.e have a euclidean distance less than a set threshold.
+
+**Fig 1 clearly shows the architecture**
+
+**Fig 4 clearly shows the protein processing**
+
+### Datasets
+
+* Davis with Kd values
+* KIBA with a combination of Ki,Id and IC50 
+**Table 1**
+
 The method proposed by this study has strong robustness and generalisability
+
+
 
 ## [Torng and Altman (3D deep convolutional neural networks for amino acid environment similarity analysis)](https://link.springer.com/article/10.1186/s12859-017-1702-0)
 
