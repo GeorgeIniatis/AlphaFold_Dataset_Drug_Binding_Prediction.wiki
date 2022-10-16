@@ -232,10 +232,25 @@ They were obtained from SwissProt, except for TC8.A which was acquired from the 
 
 ## [Jiang et al. (Drug–target affinity prediction using graph neural network and contact maps)](https://pubs.rsc.org/en/content/articlelanding/2020/ra/d0ra02297g)
 
-Drug-Target Affinity (DTA) prediction is one of the most important steps of computer-aided drug design and the introduction of highly accurate deep learning models could speed up drug development and reduce resource consumption.
+Drug-Target Affinity (DTA) predictions, an important step of virtual screening, can quickly provide information about the binding strength of target proteins to drugs, and the introduction of highly accurate deep learning models could speed up drug development and reduce resource consumption. Virtual screening is a common strategy used in computer-aided design and can be split up into structure-based, for proteins with well known structures and site information, and sequence-based, for proteins without any structural information, which is the focus of this paper. 
 
-Used the structural infromation of molecules and proteins, creating two different graphs, that were then fed into a Graph Neural Network to obtain their representations. A method called DGraphDTA was then used to make DTA predictions.
-The protein graph was constructed by predicting the protein's contact map from its sequence.
+The complicated structure of proteins and molecules make the creation of accurate representations, the features that will be passed into a ML or DL model, one of the hardest parts of the process. This is an active area of research in it of itself in computer-aided medicine.
+
+The latest sequence-based virtual screening prediciton models are based on DL
+
+DTA prediction can be treated as a binary or a regression problem which trains a model that tries to predict the dissociation constant (Kd), or the inhibition constant (Ki), or the 50% inhibitory concentration (IC50)
+
+Examples of binary models: NRLMF, KronRLS-MKL, SELF-BLM
+
+Examples of regression models: DeepDTA (Created 2 benchmark datasets), WideDTA (An improved version of DeepDTA)
+
+Graph Neural Networks (GNN) have been widely used in various reseach fields to solve different problems. A graph made of nodes and edges, irrespective of its size, is passed as the input to the GNN, providing a flexible format to extract in-depth information.
+
+Proteins contain a large number of atoms making the structure of a graph constructed with the atoms as the nodes very large and the cost of training very high.
+If the protein residues are used as the graph nodes then the constructed graph would be a long chain linked by peptide bonds, which cannot be regarded as a graph for calculation
+
+This paper used the structural infromation of molecules and proteins, creating two different graphs, that were then fed into a Graph Neural Network to obtain their representations. A method called DGraphDTA was then used to make DTA predictions.
+The protein graph was constructed by predicting the protein's contact map from its sequence, using a method called Pconsc4. The contact map is a 2D representation, usually a matrix, of a protein's 3D structure and can be passed directly to a GNN as it is an adjacency matrix.
 
 The method proposed by this study has strong robustness and generalisability
 
