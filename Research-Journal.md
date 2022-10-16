@@ -255,15 +255,33 @@ The protein graph was constructed by predicting the protein's contact map from i
 
 More formally the contact map of a protein sequence with lenth L is a matrix M with L rows and L columns where each element Mij indicates whether the correpsonding residue pair, residue i and residue j, are in contact or not, i.e have a euclidean distance less than a set threshold.
 
+After getting the adjacency matrix of the protein the node features were extracted for further processing. Since the graph was constructed with the residue as the node, the features should be selected around it. All of these properties are shown in **Table 3** PSSM seems to be important (Look at **Fig 8**)
+
 **Fig 1 clearly shows the architecture**
 
 **Fig 4 clearly shows the protein processing**
+
+### Model Architecture
+
+3 GCN Layers (Experiments for best model architecture at **Table 5 & 6**)
+1 Mean Pooling Layer (Experiment at **Fig 7**)
+2 FC Layers
+
+After the convolution of multiple GNN layers the representation of both molecule and protein are effectively extracted. The overall features of the molecule-protein pair are obtained and the final prediction is carried out through 2 FC Layers
+
+**Fig 5**
+
+The protein contact map obtained by the structure prediction method can extract the information of each residue, which is mainly reflected in the relative position and interaction of residue pairs. These interactions can fully describe the spatial structure of proteins through the vectors obtained by GNN
+
+**Table 4 Hyperparameters**
 
 ### Datasets
 
 * Davis with Kd values
 * KIBA with a combination of Ki,Id and IC50 
 **Table 1**
+
+**Performance comparison Tables 8,9,10**
 
 The method proposed by this study has strong robustness and generalisability
 
