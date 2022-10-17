@@ -329,7 +329,7 @@ The algorithm can discover arbitraty features that are most useful for solving t
 
 ### Summary
 
-Graph Convolutional Network called DeepFRI that predicts the function of proteins by using features extracted by a protein language model and protein structures. It outperforms leading sequence-based CNN, scales to current sequence repositories, has de-noising abilities and its performance drops only slightly when experimental protein structures are replaced by protein model.
+Graph Convolutional Network called DeepFRI that predicts the function of proteins by using sequence features extracted by a protein language model and protein structures. It outperforms leading sequence-based CNN, scales to current sequence repositories, has de-noising abilities and its performance drops only slightly when experimental protein structures are replaced by protein models.
 
 Its high performance was confirmed by annotating structures from the PDF and SWISS-MODEL.
 
@@ -341,6 +341,21 @@ The pre-trained amino acid sequence is derived from a task-agnostic language mod
 ### 3D CNN vs GCN
 
 3D CNNs used to extract features from protein structure demonstrated the usefulness of these features, the storing and processing of high resolution 3D structures is not memory efficient as most 3D space is empty. In contrast, GCNs, overcome these drawbacks by generalising convolutional operations on mow efficient graph-like molecular representations, having shown vast success to problems such as the prediction of biochemical activity of drugs and the prediction of interfaces between pairs of proteins.
+
+### Model
+
+The language model is used for extracting residue-level features from PDB sequences
+The GCN models used deep architecture to propagate the residue-level features between residues and construct the final protein-level feature representation
+
+The residue-level features constructed from sequences together with contact maps (Different thresholds were tested but they went with <10A) were used as the input to the GCN.
+
+3 Layers of MultiGraphConv or GAT often resulted in the best performance
+
+The GCN protein representation is obtained by concatenating features from all layers into a single feature matrix and is subsequently fed into two fully connected layers to produce the final protein function prediction.
+
+This architecture leads to the main advantage of this method as it convolves features over residues that are distant in the primary sequence but close to each other in the 3D space without having to learn these functional relevant proximities from the data. Such an operation, implemented here using GCN leads to better protein feature representation and ultimately to more accurate function predictions.
+
+**Fig 1 Shows the architecture**
 
 ### Discussion
 
