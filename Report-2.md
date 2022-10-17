@@ -1,4 +1,4 @@
-* Read through more academic papers
+* Read through more academic papers and the central dogma of molecular biology
    * Found a tool called Protr (Unfortunately an R library) that calculates lots of descriptors from protein sequences
    * Found a suitable approach to process protein 3D structures. Utilises contact maps and individual residue features (Looking for a tool/method to extract these) that are then fed into a Graph Convolutional Network
 * Questions/Topics to discuss
