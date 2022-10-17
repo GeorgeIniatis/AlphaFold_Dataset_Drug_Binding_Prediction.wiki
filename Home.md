@@ -9,6 +9,7 @@ These are usually sent before a meeting
 
 Semester 1:
 * [Report 1 (11/10/2022)](Report-1)
+* [Report 2 (18/10/2022)](Report-2)
 
 ## Other Files
 * [Research Journal](Research-Journal)
