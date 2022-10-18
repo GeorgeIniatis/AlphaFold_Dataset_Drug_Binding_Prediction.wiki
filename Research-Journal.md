@@ -255,7 +255,9 @@ The protein graph was constructed by predicting the protein's contact map from i
 
 More formally the contact map of a protein sequence with lenth L is a matrix M with L rows and L columns where each element Mij indicates whether the correpsonding residue pair, residue i and residue j, are in contact or not, i.e have a euclidean distance less than a set threshold.
 
-After getting the adjacency matrix of the protein the node features were extracted for further processing. Since the graph was constructed with the residue as the node, the features should be selected around it. All of these properties are shown in **Table 3** PSSM seems to be important (Look at **Fig 8**)
+After getting the adjacency matrix of the protein the node features were extracted for further processing. Since the graph was constructed with the residue as the node, the features should be selected around it. All of these properties are shown in **Table 3** 
+
+PSSM seems to be important (Look at **Fig 8**)
 
 **Fig 1 clearly shows the architecture**
 
