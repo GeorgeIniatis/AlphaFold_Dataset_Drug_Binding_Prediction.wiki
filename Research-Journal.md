@@ -259,6 +259,12 @@ After getting the adjacency matrix of the protein the node features were extract
 
 PSSM seems to be important (Look at **Fig 8**)
 
+Position-Specific Scoring Matrix (PSSM). also known as Position Weight Matrix (PSW) and Position-Specific Weight Matrix (PSWM), is a common representation of motifs, patterns in biological sequences, and therefore proteins. Motifs are represented as a vector of values, often probabilites although different representations can also be found, for every possible residue at each specific position of the sequence.
+
+References for PSSM defintion
+* [Encyclopedia of Bioinformatics and Computational Biology](https://www.sciencedirect.com/referencework/9780128114322/encyclopedia-of-bioinformatics-and-computational-biology)
+* This paper
+
 **Fig 1 clearly shows the architecture**
 
 **Fig 4 clearly shows the protein processing**
