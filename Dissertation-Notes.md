@@ -2,3 +2,4 @@
 - Molecular docking. Possible area of future work. Not sustainable for high throughput rate which is what we are trying to accomplish. The project is trying to create a shortlist of positive matches between protein structures and drugs. This shortlist could then be used for molecular docking
 - Remember to explain all the decisions taken in the project's life cycle
 - We will likely face a large class imbalance since experiments are mainly done to find proteins and drugs that bind together and not the other way around.
+- Many-to-Many approach
