@@ -1,3 +1,4 @@
 - Agreed that the problem the project is trying to solve is binary but the reality as everything in biology is much more complicated (Low & High binding etc). Problem could be interpreted as Classification, Regression or Ranking
 - Molecular docking. Possible area of future work. Not sustainable for high throughput rate which is what we are trying to accomplish. The project is trying to create a shortlist of positive matches between protein structures and drugs. This shortlist could then be used for molecular docking
-- Remeber to explain all the decisions taken in the project's life cycle
+- Remember to explain all the decisions taken in the project's life cycle
+- We will likely face a large class imbalance since experiments are mainly done to find proteins and drugs that bind together and not the other way around.
