@@ -6,6 +6,7 @@
 * For each protein left pubchem api calls were used to retrieve their drug interactions. Max number of interactions per protein was set to 100
 * Drug Target Interactions: **192696** , Unique Proteins: **3893**, Unique Drugs: **107484**
 * Extracted the drug descriptors from PubChem
+* Extracted protein sequence embeddings from UniProt
 
 ## Problems Encountered
 * Some proteins had binding information about hundreds/thousands of drugs that would cause us to run out of memory or the operation to be timed out when loading up the json file. 
