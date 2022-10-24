@@ -214,7 +214,7 @@ Protr on the other hand is a thorough package, written in R, that generates vari
 
 It also provides a user-friendly webpage for people without any programming knowledge, allowing them to calculate the most common descriptors for an amino acids sequence and save them to a CSV file.
 
-**Table 1 shows all the descriptors calculated by Potr**
+**Table 1 shows all the descriptors calculated by Protr **
 
 ## [Ong et al. (Efficacy of different protein descriptors in predicting protein functional families)](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-300#Tab1)
 
