@@ -5,8 +5,8 @@
 * Removed those not found and any duplicates. Left with **19966 Proteins**
 * For each protein left [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein was set to 100
 * Drug Target Interactions: **192696** , Unique Proteins: **3893**, Unique Drugs: **107484**
-* Extracted all drug descriptors from PubChem
-* Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings)
+* Extracted all drug descriptors from PubChem for each unique drug
+* Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each unique protein
 
 ## Drug Descriptors Extracted
 
