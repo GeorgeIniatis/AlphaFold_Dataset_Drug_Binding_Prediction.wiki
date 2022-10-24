@@ -3,7 +3,7 @@
 * Retrieved all the protein accession numbers and added them to the csv file
 * Using these accession numbers [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were made to retrieve the protein's name
 * Removed those not found and any duplicates. Left with **19966 Proteins**
-* For each protein left pubchem api calls were used to retrieve their drug interactions. Max number of interactions per protein was set to 100
+* For each protein left PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein was set to 100
 * Drug Target Interactions: **192696** , Unique Proteins: **3893**, Unique Drugs: **107484**
 * Extracted drug descriptors from PubChem
 * Extracted protein sequence embeddings from UniProt
