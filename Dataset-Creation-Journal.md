@@ -10,9 +10,6 @@
 
 ## Drug Descriptors Extracted
 
-
-
-
 MolecularFormula | Molecular   formula.
 -- | --
 MolecularWeight | The molecular   weight is the sum of all atomic weights of the constituent atoms in a   compound, measured in g/mol. In the absence of explicit isotope labelling,   averaged natural abundance is assumed. If an atom bears an explicit isotope   label, 100% isotopic purity is assumed at this location.
