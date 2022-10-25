@@ -7,6 +7,7 @@
 * Drug Target Interactions: **192696** , Unique Proteins: **3893**, Unique Drugs: **107484**
 * Extracted all drug descriptors from PubChem for each unique drug
 * Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each unique protein
+* Extracted protein sequence descriptors using Protr R library
 
 ## Drug Descriptors Extracted
 
@@ -47,8 +48,24 @@ EffectiveRotorCount3D | Total number   of 3D features (the sum of FeatureAccepto
 ConformerCount3D | The number of   conformers in the conformer model for a compound.
 Fingerprint2D | Base64-encoded   PubChem Substructure Fingerprint of a molecule.
 
+## Protein Sequence Descriptors Extracted
 
-
+Descriptor groups | Descriptor
+-- | --
+Amino acid composition | Amino acid composition
+  | Dipeptide composition
+  | Tripeptide composition
+  | Normalized Moreau-Broto
+Autocorrelation | Moran
+  | Geary
+  | Composition
+CTD | Transition
+  | Distribution
+Conjoint Triad | Conjoint Triad
+Quasi-sequence-order | Sequence-order-coupling number
+  | Quasi-sequence-order descriptors
+Pseudo-amino acid composition | Type I
+  | Type II
 
 ## Problems Encountered
 * Some proteins had binding information about hundreds/thousands of drugs that would cause us to run out of memory or the operation to be timed out when loading up the json file. 
