@@ -1,4 +1,5 @@
 - Worked on the dataset
+   - More info can be found at the [Dataset Creation Journal](https://github.com/GeorgeIniatis/AlphaFold_Dataset_Drug_Binding_Prediction/wiki/Dataset-Creation-Journal)
    - Drug Target Interactions: **192696**, Unique Proteins: **3893**, Unique Drugs: **107484**
    - Populated drug descriptors. Essentially all descriptors offered by PubChem
    - Extracted UniProt protein sequence embeddings
