@@ -3,6 +3,7 @@
    - Populated drug descriptors. Essentially all descriptors offered by PubChem
    - Extracted UniProt protein sequence embeddings
    - Extracted other protein sequence descriptors
+   - In the process of extracting contact maps
 - Questions/Topics to discuss:
    - Bigger dataset challenges
    - Feature quantity vs quality
