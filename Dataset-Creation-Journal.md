@@ -7,6 +7,7 @@
 * Drug Target Interactions: **192696** , Unique Proteins: **3893**, Unique Drugs: **107484**
 * Extracted all drug descriptors from PubChem for each unique drug
 * Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each unique protein
+* Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each unique protein
 * Extracted protein sequence descriptors using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library
 * Extracted contact maps from protein 3D structures using this [nanoHUB tool](https://nanohub.org/resources/contactmaps) (Converted to numpy arrays)
 * Extracted amino acids descriptors from protein sequences using [Peptides](https://www.rdocumentation.org/packages/Peptides/versions/2.4.4) R library (Converted to numpy arrays)
