@@ -8,7 +8,9 @@
 * Extracted all drug descriptors from PubChem for each unique drug
 * Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each unique protein
 * Extracted protein sequence descriptors using Protr R library
-* Extracted contact maps from protein 3D structures using this [nanoHUB tool](https://nanohub.org/resources/contactmaps)
+* Extracted contact maps from protein 3D structures using this [nanoHUB tool](https://nanohub.org/resources/contactmaps) (Converted to numpy arrays)
+* Extracted amino acids descriptors from protein sequences using Peptides R library (Converted to numpy arrays)
+* Extracted protein PSSM using Prot R (Converted to numpy arrays)
 
 ## Drug Descriptors Extracted
 
