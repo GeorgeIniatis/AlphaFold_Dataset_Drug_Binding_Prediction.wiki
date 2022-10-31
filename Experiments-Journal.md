@@ -1,3 +1,12 @@
+## Research Questions
+- Can we just use AlphaFold protein sequences (Embeddings or Descriptors) and the drug QSAR descriptors to make predictions? How accurate is such a system?
+- Can we convert AlphaFold protein structures to an embedding?
+- Can we then use these embeddings in combination with the protein sequences and the drug QSAR descriptors to make predictions? How accurate is such a system?
+- Can we find a pocket tool that works well with the AlphaFold proteins?
+- Can we identity the pockets of AlphaFold proteins and use their 3D structures, either as part of a group or individually, to make predictions? How accurate is such a system?
+- Is the trained system good enough? Can we try another method/process to improve it?
+- Can we use the trained system to predict previously unknown proteins that can bind with a drug?
+
 ## Experiment 1: Use the protein sequence and drug QSAR descriptors
 - Category 1: Uniprot Sequence Embedding + Drug QSAR Descriptors
 - Category 2: Protein Sequence Descriptors + Drug QSAR Descriptors
