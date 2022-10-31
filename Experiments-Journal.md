@@ -1,5 +1,3 @@
-## 
-
 ## Experiment 1: Use the protein sequence and drug QSAR descriptors
 - Category 1: Uniprot Sequence Embedding + Drug QSAR Descriptors
 - Category 2: Protein Sequence Descriptors + Drug QSAR Descriptors
@@ -10,6 +8,17 @@
 
 ## Experiment 3: Use the protein sequence, the protein 3D pockets and the drug QSAR descriptors
 - TBD
+
+## Building the GCN
+Things to consider:
+- Layers and number of neurons
+- Activation function
+- Batch size and batch normalisation
+- Max pooling
+- Regularisation
+- Dropout
+- Optimisation function
+- Loss function (Is this even needed?)
 
 ## Dataset
 - 80/20 split between training and test sets
