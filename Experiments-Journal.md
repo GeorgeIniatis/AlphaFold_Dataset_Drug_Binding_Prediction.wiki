@@ -13,7 +13,7 @@
 
 ## Experiment 2: Use the protein sequence, the protein 3D structure and the drug QSAR descriptors
 - Category 1: UniProt Sequence Embedding + Protein 3D Structure Embedding (Created with Contact Maps + UniProt per residue embeddings) + Drug QSAR Descriptors +- UniProt Molecular Function Keywords
-- Category 2: Protein Sequence Descriptors + Protein 3D Structure Embedding (Created with Contact Maps + Per Sesidue descriptors + PSSMs) + Drug QSAR Descriptors +- UniProt Molecular Function Keywrods
+- Category 2: Protein Sequence Descriptors + Protein 3D Structure Embedding (Created with Contact Maps + Per Sesidue descriptors + PSSMs) + Drug QSAR Descriptors +- UniProt Molecular Function Keywords
 
 ## Experiment 3: Use the protein sequence, the protein 3D pockets and the drug QSAR descriptors
 - TBD
