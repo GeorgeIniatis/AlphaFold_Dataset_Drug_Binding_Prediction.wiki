@@ -17,6 +17,7 @@ Semester 1:
 
 ## Other Files
 * [Research Journal](Research-Journal)
+* [Experiments Journal](Experiments-Journal)
 * [Dataset Creation Journal](Dataset-Creation-Journal)
 * [Glossary](Glossary)
 * [Dissertation Notes](Dissertation-Notes)
