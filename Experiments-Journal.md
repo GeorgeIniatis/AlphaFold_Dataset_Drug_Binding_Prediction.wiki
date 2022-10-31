@@ -1,3 +1,5 @@
+## 
+
 ## Experiment 1: Use the protein sequence and drug QSAR descriptors
 - Category 1: Uniprot Sequence Embedding + Drug QSAR Descriptors
 - Category 2: Protein Sequence Descriptors + Drug QSAR Descriptors
@@ -9,7 +11,9 @@
 ## Experiment 3: Use the protein sequence, the protein 3D pockets and the drug QSAR descriptors
 - TBD
 
-Classification vs Regression
+## Dataset
+- 80/20 split between training and test sets
+- For each experiment the same holdout test set will be used in order to properly compare the performance of the two different categories
 
 ## Models
 - Classification:
