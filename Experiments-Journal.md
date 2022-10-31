@@ -96,3 +96,9 @@ Things to consider:
 - Multiple metrics will be reported for each of our models
 - The models will take the class imbalance into account
 - The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions
+
+## Output System
+- Enter human protein accession and drug cid
+- Protein sequence and structure embeddings would need to be pre-calculated
+- Drug descriptors could be extracted on the spot however what if a particular descriptor is missing
+- Should become clearer as the project matures
