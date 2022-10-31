@@ -20,6 +20,18 @@ Things to consider:
 - Optimisation function
 - Loss function (Is this even needed?)
 
+### DL Information
+- For each example make a prediction (Forward pass)
+- Measure the output error
+- Go back through each layer to measure error contribution from each connection (Back propagation)
+- Make a small change to weights in direction to reduce output error (Gradient descent)
+
+### Embeddings Information
+- The embedding layer is just a hidden layer with one unit per dimension
+- Potentially hunders of dimensions. Usually square root of 4 possible values
+- Once we have the mebeddings we can use someting like PCA or t-SNE to create a nice graph
+
+
 ## Dataset
 - 80/20 split between training and test sets
 - For each experiment the same holdout test set will be used in order to properly compare the performance of the two different categories
