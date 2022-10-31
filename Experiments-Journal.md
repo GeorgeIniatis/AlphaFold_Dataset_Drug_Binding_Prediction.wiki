@@ -98,7 +98,8 @@ Things to consider:
 - The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions
 
 ## Output System
-- Enter human protein accession and drug cid
-- Protein sequence and structure embeddings would need to be pre-calculated
+- Enter human protein accession and drug cid and model (Or just our best one?)
+- Protein sequence and structure embeddings would need to be pre-calculated. Would need a csv with these pre-calculated values
 - Drug descriptors could be extracted on the spot however what if a particular descriptor is missing
+- System predicts if the two bind and returns a confidence score if possible
 - Should become clearer as the project matures
