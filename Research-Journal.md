@@ -33,9 +33,15 @@ Sudden changes in protein binding, usually caused when multiple drugs are being 
 * [Protein binding of drugs](https://derangedphysiology.com/main/cicm-primary-exam/required-reading/pharmacokinetics/Chapter%20334/protein-binding-drugs)
 * [Drug Protein Binding](https://www.sciencedirect.com/topics/pharmacology-toxicology-and-pharmaceutical-science/protein-binding)
 
+## Nature Of The Problem
+
+Multiple past QSAR studies discussing drug binding focussed on the deactivation of just a single protein that they deemed important enough and oftentimes they would not even take into account the protein's information, purely focus on the drug molecules and their descriptors. However, this is not what we aimed to do in this study. Our aim was to create a general protein-drug binding prediction approach, meaning testing multiple proteins against many different drugs, which meant taking into account the protein information to make our predictions.
+
+We need to find common patterns between proteins that bind to the same drug
+
 ## Project Introduction & Objectives
 
-To simplify the problem we have decided to treat it as binary, a drug can bind itself to a protein or not, even though as mentioned the reality is much more complicated and nuanced than that, as anything dealing with the human body. A drug can be highly bound to a particular protein and less so to another but in the context of this project we would still consider the drug to binding to both proteins. This was chosen to simplify the problem we would be trying to solve as we felt trying to predict how much a drug binds to a particular protein would add uneccesary complexity that would be unproductive for the project. This however, could be the subject of future work that could build upon the findings of this project if deemed successful.
+To simplify the problem we have decided to treat it as binary, a drug can bind itself to a protein or not, even though as mentioned the reality is much more complicated and nuanced than that, as anything dealing with the human body. A drug can be highly bound to a particular protein and less so to another but in the context of this project we would still consider the drug to bind to both proteins. This was chosen to simplify the problem we would be trying to solve as we felt trying to predict how much a drug binds to a particular protein would add uneccesary complexity that would be unproductive for the project. This however, could be the subject of future work that could build upon the findings of this project if deemed successful.
 
 This project aims to use all the predicted proteins' structures inside the human body to try an create a system that can predict whether a particular protein and a drug bind together or not.
 
@@ -43,11 +49,7 @@ This project aims to use all the predicted proteins' structures inside the human
 
 **Why is a system neeed? Is manual verification expensive,time-consuming and inneficient?**
 
-## Nature Of The Problem
 
-Multiple past QSAR studies discussing drug binding focussed on the deactivation of just a single protein that they deemed important enough and oftentimes they would not even take into account the protein's information, purely focus on the drug molecules and their descriptors. However, this is not what we aimed to do in this study. Our aim was to create a general protein-drug binding prediction approach, meaning testing multiple proteins against many different drugs, which meant taking into account the protein information to make our predictions.
-
-We need to find common patterns between proteins that bind to the same drug
 
 ## Central Dogma of Molecular Biology
 
