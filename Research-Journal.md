@@ -110,7 +110,7 @@ The general QSAR supervised modelling process includes the following modular ste
 7. Test your model against dummy models. Make sure that your model is better than choosing randomly 
 8. Try to make your model more interpretable. How does it reach its decisions? Are the decisions making sense?
 
-**Paper provides really good descriptors of ML models and supervised and unsupervised processes**
+**Paper provides really good descriptions of ML models and supervised and unsupervised processes**
 
 ## [Shar et al. (Pred-binding: large-scale protein–ligand binding affinity prediction)](https://www.tandfonline.com/doi/full/10.3109/14756366.2016.1144594)
 
