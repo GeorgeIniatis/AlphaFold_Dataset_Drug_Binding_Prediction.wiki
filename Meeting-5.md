@@ -9,5 +9,5 @@ Q: Protein structure embeddings need to be trained just as any other DL layer. W
 - Could use the contact maps and at a later stage the pocket contact maps
 
 ## Action Plan
-- Do some reading about strategies to create this embeddings
+- Do some reading about strategies to create these embeddings
 - Hopefully create a model that extracts these
