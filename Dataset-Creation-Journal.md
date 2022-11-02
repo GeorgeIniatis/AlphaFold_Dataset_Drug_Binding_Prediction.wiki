@@ -16,6 +16,7 @@
    * Binding DTIs: **120764**
    * Non-Binding DTIs: **44111**
    * Class imbalance roughly 3:1
+   * DTIs with Protein Molecular Functions: **150702**
 
 ## Drug Descriptors Extracted
 
