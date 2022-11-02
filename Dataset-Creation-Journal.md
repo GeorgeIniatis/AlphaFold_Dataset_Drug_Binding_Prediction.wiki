@@ -12,7 +12,10 @@
 * Extracted contact maps from protein 3D structures using this [nanoHUB tool](https://nanohub.org/resources/contactmaps) (Converted to numpy arrays)
 * Extracted amino acids descriptors from protein sequences using [Peptides](https://www.rdocumentation.org/packages/Peptides/versions/2.4.4) R library (Converted to numpy arrays)
 * Extracted protein PSSM using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library (Converted to numpy arrays)
-- Removed 27,725 entries for missing descriptors either drug or protein ones. Dataset site after removal: **164875**
+* Removed 27,725 entries for missing descriptors either drug or protein ones. Dataset site after removal: **164875**
+   * Binding DTIs: **120764**
+   * Non-Binding DTIs: **44111**
+   * Class imbalance roughly 3:1
 
 ## Drug Descriptors Extracted
 
