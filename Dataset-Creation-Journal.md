@@ -18,6 +18,9 @@
    * Non-Binding DTIs: **44111**
    * Class imbalance roughly 3:1
    * DTIs with Protein Molecular Functions: **150702**
+* Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
+* Protein Molecular Functions one-hot encoding
+* Protein Sequence UniProt embeddings each entry given a column
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2625
 * Optimised dataframe memory usage from 11.54Gbs to 5.46Gbs
 
