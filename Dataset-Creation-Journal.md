@@ -22,7 +22,7 @@
 * Protein Molecular Functions one-hot encoding
 * Protein Sequence UniProt embeddings each entry given a column
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2625
-* Optimised dataframe memory usage from 11.54Gbs to 5.46Gbs
+* Optimised dataframe memory usage from 11.54Gbs to 7.44Gbs
 
 ## Drug Descriptors Extracted
 
