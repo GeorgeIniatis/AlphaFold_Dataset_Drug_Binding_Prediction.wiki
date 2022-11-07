@@ -1,0 +1,9 @@
+- Data Exploration & Cleaning
+   - [Dataset Creation Journal](https://github.com/GeorgeIniatis/AlphaFold_Dataset_Drug_Binding_Prediction/wiki/Dataset-Creation-Journal) Updated
+   - Removed 27,725 entries for missing descriptors either drug or protein ones. Dataset site after removal: 164875 (120754 Binding, 44111 Non-Binding)
+   - Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
+   - Protein Molecular Functions one-hot encoding
+   - Protein Sequence UniProt embeddings each entry given a column
+   - Used PCA to reduce Tripeptide Descriptors from 8000 to 2625
+   - Optimised dataframe memory usage from 11.54Gbs to 5.46Gbs
+   - Currently running RFECV using Fidra to reduce the number of features further
