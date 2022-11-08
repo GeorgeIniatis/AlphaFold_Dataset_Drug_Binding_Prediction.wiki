@@ -8,5 +8,6 @@
    - Optimised dataframe memory usage from 11.54Gbs to 5.46Gbs
    - Currently running RFECV using Fidra to reduce the number of features further
 - No NN created as of yet
+- Some work on the interim report
 - Questions/Topics to discuss:
    - Used a sample of just 10,000 entries from the training set to reduce the running time of RFECV, otherwise it would need weeks to compute. Is this reasonable?
