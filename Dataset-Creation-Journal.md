@@ -24,6 +24,7 @@
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2625
 * Optimised dataframe memory usage from 11.54Gbs to 5.46Gbs
 * Used RFECV on a sample of 10000 entries from the training set to reduce the features from **Original Number** to **Reduced Number**
+* PCA and TSNE plots 
 
 ## Drug Descriptors Extracted
 
