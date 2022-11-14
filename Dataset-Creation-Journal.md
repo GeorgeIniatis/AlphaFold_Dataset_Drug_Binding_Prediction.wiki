@@ -23,7 +23,7 @@
 * Protein Sequence UniProt embeddings each entry given a column
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2625
 * Optimised dataframe memory usage from 11.54Gbs to 5.46Gbs
-* Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6607Number** to **1045**. Only 1 molecular function was selected by feature selection and we decided to outright remove to reduce complexity. Therefore, we were left with **1044** features.
+* Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6607** to **1045**. Only 1 molecular function was selected by feature selection and we decided to outright remove to reduce complexity. Therefore, we were left with **1044** features.
 * PCA and TSNE plots 
 * Baseline models with the selected drug descriptors and protein sequence descriptors.
 
