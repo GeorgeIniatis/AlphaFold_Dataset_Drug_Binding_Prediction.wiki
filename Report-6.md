@@ -1,0 +1,6 @@
+- RFECV reduced our number of features from **6607** to **1044**
+- Currently training baseline models use the selected drug descriptors and protein sequence descriptors with Fidra
+- Baseline models are being optimised using [BaysesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
+- Working on the NN
+- Questions/Topics to discuss:
+   - Is a 5-fold cross validation reasonable or should we use 10-fold?
