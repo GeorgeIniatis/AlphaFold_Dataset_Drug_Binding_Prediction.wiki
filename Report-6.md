@@ -1,6 +1,6 @@
 - RFECV reduced our number of features from **6607** to **1044**
 - Currently training baseline models use the selected drug descriptors and protein sequence descriptors with Fidra
-- Baseline models are being optimised using [BaysesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
+- Baseline models are being optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 - Working on the NN
    - Will use PyTorch Geometric to create the graph representation of the protein
    - Currently working on the dataset class
