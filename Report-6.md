@@ -2,5 +2,7 @@
 - Currently training baseline models use the selected drug descriptors and protein sequence descriptors with Fidra
 - Baseline models are being optimised using [BaysesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 - Working on the NN
+   - Will use PyTorch Geometric to create the graph representation of the protein
+   - Currently working on the dataset class
 - Questions/Topics to discuss:
    - Is a 5-fold cross validation reasonable or should we use 10-fold?
