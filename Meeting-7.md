@@ -12,7 +12,7 @@ This meeting was mainly focussed on a progress update and some Q/A
    - Parts could be used in the final paper
 
 ## Action Plan
-- Spend the following 2 weeks on the NN and the rest of the time on the interim report
+- Use the following 2 weeks on the NN and the rest of the time on the interim report
 
 ## Notes
 - No meeting on the 23rd
