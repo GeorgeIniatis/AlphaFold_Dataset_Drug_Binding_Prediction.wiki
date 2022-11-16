@@ -7,6 +7,7 @@ Semester 1:
 * [Meeting 4 (26/10/2022)](Meeting-4)
 * [Meeting 5 (02/11/2022)](Meeting-5)
 * [Meeting 6 (09/11/2022)](Meeting-6)
+* [Meeting 7 (16/11/2022)](Meeting-7)
 
 ## Status Reports 
 These are usually sent before a meeting
