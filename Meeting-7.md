@@ -6,7 +6,7 @@ This meeting was mainly focussed on a progress update and some Q/A
    - Discussed LOOCV and some of its drawbacks
    - Also discussed the nature of very small datasets 
 
-- Disccused about the interim report
+- Some discussion about the interim report
    - Be aware of it as this time is marked (20%)
    - Literature review
    - Parts could be used in the final paper
