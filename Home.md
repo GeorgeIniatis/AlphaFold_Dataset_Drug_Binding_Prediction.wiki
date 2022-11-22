@@ -19,6 +19,8 @@ Semester 1:
 * [Report 4 (01/11/2022)](Report-4)
 * [Report 5 (08/11/2022)](Report-5)
 * [Report 6 (15/11/2022)](Report-6)
+* [Report 7 (28/11/2022)](Report-7)
+
 
 ## Other Files
 * [Research Journal](Research-Journal)
