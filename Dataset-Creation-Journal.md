@@ -2,7 +2,7 @@
 * Downloaded the human proteins from [AlphaFold](https://alphafold.ebi.ac.uk/download) (UP000005640) - **23391 Proteins**
 * Retrieved all the protein accession numbers and sequences, and added them to the csv file
 * Using these accession numbers [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were made to retrieve the protein's name
-* Removed those not found and any duplicates. Left with **19966 Proteins**
+* Removed those not found and any duplicates (Kept only F1 from AlphaFold). Left with **19966 Proteins**
 * For each protein left [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein were set to 100
 * Drug Target Interactions: **192696** , Unique Proteins: **3893**, Unique Drugs: **107483**
 * Extracted all drug descriptors from PubChem for each unique drug
