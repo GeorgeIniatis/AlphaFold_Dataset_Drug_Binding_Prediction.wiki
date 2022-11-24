@@ -1,13 +1,13 @@
 ## Process
 * Downloaded the human proteins from [AlphaFold](https://alphafold.ebi.ac.uk/download) (UP000005640) - **23391 Proteins**
 * Retrieved all the protein accession numbers and sequences, and added them to the csv file
+* Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each protein
+* Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein
 * Using these accession numbers [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were made to retrieve the protein's name
 * Removed those not found and any duplicates (Kept only F1 from AlphaFold). Left with **19966 Proteins**
 * For each protein left [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein were set to 100
 * Drug Target Interactions: **192630** , Unique Proteins: **3895**, Unique Drugs: **107145** (After removing DTIs with NaN Drug_CID)
 * Extracted all drug descriptors from PubChem for each unique drug
-* Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each unique protein
-* Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each unique protein
 * Extracted protein sequence descriptors using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library
 * Extracted contact maps from protein 3D structures using this [nanoHUB tool](https://nanohub.org/resources/contactmaps) (Converted to numpy arrays)
 * Extracted amino acids descriptors from protein sequences using [Peptides](https://www.rdocumentation.org/packages/Peptides/versions/2.4.4) R library (Converted to numpy arrays)
