@@ -1,6 +1,6 @@
 ## Process
 * Downloaded the human proteins from [AlphaFold](https://alphafold.ebi.ac.uk/download) (UP000005640) - **23391 Proteins**
-* Retrieved all the protein accession numbers and sequences, and added them to the csv file
+* Retrieved all the protein accession numbers and sequences
 * Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each protein
 * Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein
 * Using these accession numbers [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were made to retrieve the protein's name
