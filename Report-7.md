@@ -3,3 +3,4 @@
 - Questions/Topics to discuss:
    - Should i use some form of CV for the NN?
    - Protein embeddings can be extracted from linear layers using a forward hook. Obviously this can be done for the proteins present in the training set, but what about the ones outside of it. Is there any way to get these protein embeddings?
+   - Interim report expectations
