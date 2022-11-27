@@ -3,5 +3,5 @@
 - Baseline models trained
 - Questions/Topics to discuss:
    - Should i use some form of CV for the NN?
-   - Some of the baseline models achieved very high performance (>0.95 F1 Score). Could this be because of training data contamination. Some of the proteins and drugs are present in both sets, but not in the same combination.
+   - Some of the baseline models achieved very high performance (>0.95 F1 Score). Could this be because of training data contamination. Some of the proteins and drugs are present in both sets, but not in the same combinations. Should i try to keep some drugs and proteins just in the test set?
    - Interim report expectations
