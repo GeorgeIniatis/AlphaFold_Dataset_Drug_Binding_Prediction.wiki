@@ -13,11 +13,10 @@
 * Extracted amino acids descriptors from protein sequences using [Peptides](https://www.rdocumentation.org/packages/Peptides/versions/2.4.4) R library (Converted to numpy arrays)
 * Extracted protein PSSM using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library (Converted to numpy arrays)
 * Extracted amino acid emebeddings from [UniProt](https://www.uniprot.org/help/embeddings) (Converted to numpy array)
-* Removed 27,725 entries for missing descriptors either drug or protein ones. Dataset site after removal: **164875**
-   * Binding DTIs: **120764**
-   * Non-Binding DTIs: **44111**
+* Removed **27475** entries for missing descriptors either drug or protein ones. Dataset site after removal: **165155**
+   * Binding DTIs: **121315**
+   * Non-Binding DTIs: **43840**
    * Class imbalance roughly 3:1
-   * DTIs with Protein Molecular Functions: **150702**
 * Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
 * Protein Molecular Functions one-hot encoding
 * Protein Sequence UniProt embeddings each entry given a column
