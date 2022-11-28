@@ -1,6 +1,7 @@
 - Refactored code
-- NN Ready to train
+- NN Ready
 - Baseline models trained
+- Some interim report work
 - Questions/Topics to discuss:
    - Should i use some form of CV for the NN?
    - Some of the baseline models achieved very high performance on the test set (>0.95 F1 Score). Could this be because of data contamination between the training and test sets. Some of the proteins and drugs are present in both sets, but not in the same combinations. Should i try to keep some drugs and proteins just in the test set?
