@@ -20,8 +20,8 @@
 * Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
 * Protein Molecular Functions one-hot encoding
 * Protein Sequence UniProt embeddings each entry given a column
-* Used PCA to reduce Tripeptide Descriptors from 8000 to 2626
-* Optimised dataframe memory usage to 2.02Gbs
+* Used PCA to reduce Tripeptide Descriptors from 8000 to 2616
+* Optimised dataframe memory usage from 8.02Gbs to 2.02Gbs
 * Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6607** to **1045**. Only 1 molecular function was selected by feature selection and we decided to outright remove to reduce complexity. Therefore, we were left with **1044** features.
 * PCA and TSNE plots 
 * Baseline models with the selected drug descriptors and protein sequence descriptors. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
