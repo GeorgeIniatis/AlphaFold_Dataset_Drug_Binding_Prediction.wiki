@@ -13,16 +13,16 @@
 * Extracted amino acids descriptors from protein sequences using [Peptides](https://www.rdocumentation.org/packages/Peptides/versions/2.4.4) R library (Converted to numpy arrays)
 * Extracted protein PSSM using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library (Converted to numpy arrays)
 * Extracted amino acid emebeddings from [UniProt](https://www.uniprot.org/help/embeddings) (Converted to numpy array)
-* Removed **27475** entries for missing descriptors either drug or protein ones. Dataset site after removal: **165155**
-   * Binding DTIs: **121315**
-   * Non-Binding DTIs: **43840**
+* Removed **26948** entries for missing descriptors either drug or protein ones. Dataset site after removal: **163080**
+   * Binding DTIs: **112597**
+   * Non-Binding DTIs: **50483**
    * Class imbalance roughly 3:1
 * Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
 * Protein Molecular Functions one-hot encoding
 * Protein Sequence UniProt embeddings each entry given a column
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2616
-* Optimised dataframe memory usage from 8.02Gbs to 2.02Gbs
-* Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6607** to **1045**. Only 1 molecular function was selected by feature selection and we decided to outright remove to reduce complexity. Therefore, we were left with **1044** features.
+* Optimised dataframe memory usage from 8Gbs to 2Gbs
+* Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6474** to **TBD**. Only 1 molecular function was selected by feature selection and we decided to outright remove to reduce complexity. Therefore, we were left with **1044** features.
 * PCA and TSNE plots 
 * Baseline models with the selected drug descriptors and protein sequence descriptors. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 
