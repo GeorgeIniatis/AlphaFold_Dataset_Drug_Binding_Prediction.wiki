@@ -16,7 +16,7 @@
 * Removed **26948** entries for missing descriptors either drug or protein ones. Dataset site after removal: **163080**
    * Binding DTIs: **112597**
    * Non-Binding DTIs: **50483**
-   * Class imbalance roughly 2:1
+   * Class imbalance roughly **2:1**
 * Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
 * Protein Molecular Functions one-hot encoding
 * Protein Sequence UniProt embeddings each entry given a column
