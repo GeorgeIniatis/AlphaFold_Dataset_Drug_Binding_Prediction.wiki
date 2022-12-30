@@ -22,7 +22,7 @@
 * Protein Sequence UniProt embeddings each entry given a column
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2616
 * Optimised dataframe memory usage from 8Gbs to 2Gbs
-* Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6474** to **TBD**.
+* Used RFECV on a sample of 10000 entries from the training set to reduce the features from **6474** to **388**.
 * PCA and TSNE plots 
 * Baseline models with the selected drug descriptors and protein sequence descriptors. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 
