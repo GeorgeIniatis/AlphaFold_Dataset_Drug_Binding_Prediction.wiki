@@ -14,8 +14,8 @@
 * Extracted protein PSSM using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library (Converted to numpy arrays)
 * Extracted amino acid emebeddings from [UniProt](https://www.uniprot.org/help/embeddings) (Converted to numpy array)
 * Removed **26948** entries for missing descriptors either drug or protein ones. Dataset site after removal: **163080**
-   * Classification: Binding DTIs: **112597**, Non-Binding DTIs: **50483**, Class imbalance roughly: **2:1**
-   * Regression: Binding DTIs: **5365**, Non-Binding DTIs: **15007**, Class imbalance roughly: **1:3**
+   * **Classification Problem**: Binding DTIs: **112597**, Non-Binding DTIs: **50483**, Class imbalance roughly: **2:1**
+   * **Regression Problem (Kd)**: Binding DTIs: **5365**, Non-Binding DTIs: **15007**, Class imbalance roughly: **1:3**
 * Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
 * Protein Molecular Functions one-hot encoding
 * Protein Sequence UniProt embeddings each entry given a column
