@@ -3,3 +3,11 @@
 - Remember to explain all the decisions taken in the project's life cycle
 - We will likely face a large class imbalance since experiments are mainly done to find proteins and drugs that bind together and not the other way around.
 - Many-to-Many approach
+- General Notes
+   - Make sure everything you write has a purpose
+   - Make your arguments easy to follow for the markers
+   - State your hypothesis early on and the all things you want to test
+   - Keep personal stuff out of it
+   - Simplify where possible
+   - Good evaluation is critical
+   - Show your results good or bad. Reach an unbiased conclusion
