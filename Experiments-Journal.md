@@ -93,7 +93,7 @@ Things to consider:
 - Cross validation will be used to find the best hyperparameters for our models
 - Multiple metrics will be reported for each of our models
 - The models will take the class imbalance into account
-- The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions (Is it?)
+- The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions
 
 ## Output System
 - Enter human protein accession and drug cid and model (Or just our best one?)
