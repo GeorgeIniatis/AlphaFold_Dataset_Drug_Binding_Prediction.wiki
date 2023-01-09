@@ -7,15 +7,12 @@
 - Is the trained system good enough? Can we try another method/process to improve it?
 - Can we use the trained system to predict previously unknown proteins that can bind with a drug?
 
-## Experiment 1: Baseline Models using the selected protein sequence and drug QSAR descriptors
-
-## Experiment 2: Create 3D structure embeddings using protein contact maps, residue descriptors, PSSMs, and UniProt per residue embeddings
-- The embeddings will be calculated using a GNN that tried to predict a protein's functional family
-
-## Experiment 3: Enhanced Models using the protein 3D structure embeddings in addition to the selected protein sequence and drug QSAR descriptors                
-
-## Experiment 4: Use the protein sequence, the protein 3D pockets and the drug QSAR descriptors
-- TBD
+## Experiments
+   - Baseline Models using the selected protein sequence and drug QSAR descriptors
+   - Create 3D structure embeddings using protein contact maps, residue descriptors, PSSMs, and UniProt per residue embeddings
+      - The embeddings will be calculated using a GNN that tried to predict a protein's functional family
+   - Enhanced Models using the protein 3D structure embeddings in addition to the selected protein sequence and drug QSAR descriptors 
+   - Enhanced Models using the protein 3D pockets embeddings in addition to the selected protein sequence and drug QSAR descriptors (TBD)
 
 ## Building the GCN
 Things to consider:
@@ -37,12 +34,13 @@ Things to consider:
 ### Embeddings Information
 - The embedding layer is just a hidden layer with one unit per dimension
 - Potentially hunders of dimensions. Usually square root of 4 possible values
-- Once we have the mebeddings we can use someting like PCA or t-SNE to create a nice graph
+- Once we have the embeddings we can use someting like PCA or t-SNE to create a nice graph
 
 
-## Dataset
-- 80/20 split between training and test sets
-- For each experiment the same holdout test set will be used in order to properly compare the performance of the two different categories
+## Training & Test Sets
+- Given the nature of our dataset, many proteins can be associated with many drugs, we cannot do the traditional 80/20 split.
+- What we chose to do is take a small subset of our dataset as our test set and remove any proteins and drugs associated with it from the training set. This has of course led to us not utilising some entries from the dataset but we are still left with a substantial amount of training and test data.
+- We will use the same holdout test set to properly compare the performances of the baseline and enhanced models
 
 ## Models
 - Classification:
@@ -86,7 +84,8 @@ Things to consider:
 ## Evaluation
 - Dummy models
 - Test set for each experiment
-- Permutation testing for model robustness
+- Permutation testing for model robustness (Not suitable for large datasets as in our case)
+- Boostrap confidence intervals
 
 ## Common Practices
 - Data will be scaled
@@ -94,7 +93,7 @@ Things to consider:
 - Cross validation will be used to find the best hyperparameters for our models
 - Multiple metrics will be reported for each of our models
 - The models will take the class imbalance into account
-- The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions
+- The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions (Is it?)
 
 ## Output System
 - Enter human protein accession and drug cid and model (Or just our best one?)
