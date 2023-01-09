@@ -7,15 +7,14 @@
 - Is the trained system good enough? Can we try another method/process to improve it?
 - Can we use the trained system to predict previously unknown proteins that can bind with a drug?
 
-## Experiment 1: Use the protein sequence and drug QSAR descriptors
-- Category 1: Uniprot Sequence Embedding + Drug QSAR Descriptors
-- Category 2: Protein Sequence Descriptors + Drug QSAR Descriptors
+## Experiment 1: Baseline Models using the selected protein sequence and drug QSAR descriptors
 
-## Experiment 2: Use the protein sequence, the protein 3D structure and the drug QSAR descriptors
-- Category 1: UniProt Sequence Embedding + Protein 3D Structure Embedding (Created with Contact Maps + UniProt per residue embeddings) + Drug QSAR Descriptors +- UniProt Molecular Function Keywords
-- Category 2: Protein Sequence Descriptors + Protein 3D Structure Embedding (Created with Contact Maps + Per Sesidue descriptors + PSSMs) + Drug QSAR Descriptors +- UniProt Molecular Function Keywords
+## Experiment 2: Create 3D structure embeddings using protein contact maps, residue descriptors, PSSMs, and UniProt per residue embeddings
+- The embeddings will be calculated using a GNN that tried to predict a protein's functional family
 
-## Experiment 3: Use the protein sequence, the protein 3D pockets and the drug QSAR descriptors
+## Experiment 3: Enhanced Models using the protein 3D structure embeddings in addition to the selected protein sequence and drug QSAR descriptors                
+
+## Experiment 4: Use the protein sequence, the protein 3D pockets and the drug QSAR descriptors
 - TBD
 
 ## Building the GCN
