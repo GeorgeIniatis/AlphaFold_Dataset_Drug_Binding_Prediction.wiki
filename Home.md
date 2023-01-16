@@ -9,6 +9,8 @@ Semester 1:
 * [Meeting 6 (09/11/2022)](Meeting-6)
 * [Meeting 7 (16/11/2022)](Meeting-7)
 * [Meeting 8 (29/11/2022)](Meeting-8)
+Semester 2:
+* [Meeting 9 (16/01/2023)](Meeting-9)
 
 ## Status Reports 
 These are usually sent before a meeting
@@ -21,6 +23,7 @@ Semester 1:
 * [Report 5 (08/11/2022)](Report-5)
 * [Report 6 (15/11/2022)](Report-6)
 * [Report 7 (28/11/2022)](Report-7)
+Semester 2:
 * [Report 8 (15/01/2023)](Report-8)
 
 
