@@ -21,7 +21,7 @@ Semester 1:
 * [Report 5 (08/11/2022)](Report-5)
 * [Report 6 (15/11/2022)](Report-6)
 * [Report 7 (28/11/2022)](Report-7)
-* [Report 8 (TBD)](Report-8)
+* [Report 8 (15/01/2023)](Report-8)
 
 
 ## Other Files
