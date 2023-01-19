@@ -27,6 +27,7 @@ Semester 1:
 
 Semester 2:
 * [Report 8 (15/01/2023)](Report-8)
+* [Report 9 (22/01/2023)](Report-9)
 
 
 ## Other Files
