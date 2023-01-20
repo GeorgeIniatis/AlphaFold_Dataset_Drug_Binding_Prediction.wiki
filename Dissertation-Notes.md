@@ -3,6 +3,8 @@
 - Remember to explain all the decisions taken in the project's life cycle
 - We will likely face a large class imbalance since experiments are mainly done to find proteins and drugs that bind together and not the other way around.
 - Many-to-Many approach
+- Would be interesting to compare the feature selection for Classification & Regression. Maybe an interesting overlap emerges?
+- Remember to mention the overfitting done by KNN, DTC and RFC for Classification. Make sure to provide a reasonable explanation
 - General Notes
    - Make sure everything you write has a purpose
    - Make your arguments easy to follow for the markers
