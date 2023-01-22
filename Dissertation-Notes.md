@@ -6,6 +6,7 @@
 - Would be interesting to compare the feature selection for Classification & Regression. Maybe an interesting overlap emerges?
 - Remember to mention the overfitting done by KNN, DTC and RFC for Classification. Make sure to provide a reasonable explanation
 - Mention that Classification was the main focus of the project and Regression was just done as a proof of concept or an interesting experiment
+- Comparison with other studies. Ideas might arise or nice comparisons
 - General Notes
    - Make sure everything you write has a purpose
    - Make your arguments easy to follow for the markers
