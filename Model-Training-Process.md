@@ -8,6 +8,9 @@
 
 
 ## MFs Classification
+* Decided to simplify problem from multi-label to one-class classification. The molecular function we will be trying to predict is "DNA Binding"
+* No training and test sets needed since this is a means to an end to get protein structural embeddings
+* Set Size: **11202**
 
 
 ## Training & Test Sets
