@@ -1,0 +1,4 @@
+- DTIs model ready to train
+- Embedding model ready to train
+- Questions/Topics to discuss:
+   - Anything else that would add value to the project
