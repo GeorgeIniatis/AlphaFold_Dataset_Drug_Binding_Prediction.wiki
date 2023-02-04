@@ -8,6 +8,7 @@
 - Mention that Classification was the main focus of the project and Regression was just done as a proof of concept or an interesting experiment
 - Comparison with other studies. Ideas might arise or nice comparisons
 - In these types of problem the training and test sets can never be completely independent from one another
+- Used a sample of 10,000 entries for feature selection
 - General Notes
    - Make sure everything you write has a purpose
    - Make your arguments easy to follow for the markers
