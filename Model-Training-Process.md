@@ -15,7 +15,7 @@
 * Decided to simplify problem from multi-label to one-class classification. The molecular function we will be trying to predict is "DNA Binding" as it is the most prevalent
 * No training and test sets needed since this is a means to an end to get protein structural embeddings
 * Set Size: **11202**
-* Used RFECV to reduce the features from **7757** to **TBD**.
+* Used RFECV to reduce the features from **7757** to **144**.
 
 
 ## Training & Test Sets
