@@ -23,7 +23,7 @@ Things to consider:
 - Regularisation
 - Dropout
 - Optimisation function
-- Loss function (Is this even needed?)
+- Loss function
 
 ### DL Information
 - For each example make a prediction (Forward pass)
@@ -31,10 +31,14 @@ Things to consider:
 - Go back through each layer to measure error contribution from each connection (Back propagation)
 - Make a small change to weights in direction to reduce output error (Gradient descent)
 
-### Embeddings Information
+### Embeddings
+<!---
 - The embedding layer is just a hidden layer with one unit per dimension
 - Potentially hunders of dimensions. Usually square root of 4 possible values
+--->
+- Extracted from a linear layer
 - Once we have the embeddings we can use someting like PCA or t-SNE to create a nice graph
+
 
 ## Output System
 - Enter human protein accession and drug cid and model (Or just our best one?)
