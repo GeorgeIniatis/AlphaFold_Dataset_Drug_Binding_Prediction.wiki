@@ -6,6 +6,9 @@
 * Used RFECV on a sample of 2000 entries from the **regression** training set to reduce the features from **6474** to **693**
 * Baseline models with the selected drug descriptors and protein sequence descriptors. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 * Enhanced models with the selected drug descriptors and protein sequence descriptors and the protein structure embeddings. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
+   * Structure embeddings could not be created for all proteins therefore the Training and Test sets size we slightly diminished
+   * **Classification**: Training set size: 60202, Test set size: 497
+   * **Regression**: Training set size: TBD, Test set size: TBD
 
 
 ## MFs Classification
