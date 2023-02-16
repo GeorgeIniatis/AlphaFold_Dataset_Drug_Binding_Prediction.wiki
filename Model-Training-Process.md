@@ -5,6 +5,7 @@
 * Used RFECV on a sample of 10000 entries from the **classification** training set to reduce the features from **6474** to **388**.
 * Used RFECV on a sample of 2000 entries from the **regression** training set to reduce the features from **6474** to **693**
 * Baseline models with the selected drug descriptors and protein sequence descriptors. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
+* Enhanced models with the selected drug descriptors and protein sequence descriptors and the protein structure embeddings. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 
 
 ## MFs Classification
