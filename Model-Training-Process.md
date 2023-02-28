@@ -7,8 +7,8 @@
 * Baseline models with the selected drug descriptors and protein sequence descriptors. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
 * Enhanced models with the selected drug descriptors and protein sequence descriptors and the protein structure embeddings. Optimised using [BayesSearchCV](https://scikit-optimize.github.io/stable/modules/generated/skopt.BayesSearchCV.html)
    * Structure embeddings could not be created for all proteins therefore the Training and Test sets size we slightly diminished
-   * **Classification**: Training set size: 60202, Test set size: 497
-   * **Regression**: Training set size: TBD, Test set size: TBD
+   * **Classification**: Training set size: 89964, Test set size: 740
+   * **Regression**: Training set size: 9658, Test set size: 95
 
 
 ## MFs Classification
