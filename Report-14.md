@@ -1,0 +1,5 @@
+- Baseline & Enhanced models trained
+- Classification & Regression NNs trained
+- Model interpretability and error analysis integrated
+- Working on streamlit app & visualisation for paper
+- Dissertation writing starting the following week
