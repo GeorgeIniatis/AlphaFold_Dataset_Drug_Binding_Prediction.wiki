@@ -48,6 +48,6 @@ Semester 2:
 * [Glossary](Glossary)
 * [Dissertation Notes](Dissertation-Notes)
 
-## References Quick Access
+<!-- ## References Quick Access -->
 
 
