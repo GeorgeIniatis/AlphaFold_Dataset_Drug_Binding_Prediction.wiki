@@ -44,7 +44,7 @@ Semester 2:
 ## Other Files
 * [Research Journal](Research-Journal)
 * [Experiments Journal](Experiments-Journal)
-* [Dataset Creation Journal](Dataset-Creation-Journal)
+* [DTIs Dataset Creation Journal](Dataset-Creation-Journal)
 * [Model Training Process](Model-Training-Process)
 * [Glossary](Glossary)
 * [Dissertation Notes](Dissertation-Notes)
