@@ -15,6 +15,6 @@
 * Used PCA to reduce Tripeptide Descriptors from **8000** to **4813**
 * Removed **20** entries for missing protein sequence descriptors. Dataset size after removal: **11202 Proteins**
 * Decided to simplify problem from multi-label to one-class classification. The molecular function we would be trying to predict would be "DNA Binding" as it was the most prevalent
-* Used [RFECV](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.RFECV.html) to reduce the protein sequence descriptors from **7757** to **144**.
+* Used [RFECV](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.RFECV.html) to reduce the protein sequence descriptors from **7757** to **144**
                
                 
