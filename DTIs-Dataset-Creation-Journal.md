@@ -5,7 +5,7 @@
 * Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein. These would be used in the embedding model
 * Using these accession numbers [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were made to retrieve the protein's name
 * Removed those not found and any duplicates (Kept only F1 from AlphaFold). Left with **19966 Proteins**
-* For each protein left [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein were set to 100. If the number of interactions exceeded that a random selection was made
+* For each protein left [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein were set to 100. If the number of interactions exceeded that number a random selection of 100 DTIs was made
 * Drug Target Interactions: **190028** , Unique Proteins: **3875**, Unique Drugs: **117585**
 * Extracted all drug descriptors available from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) for each unique drug using API calls
 * Extracted protein sequence descriptors using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library
