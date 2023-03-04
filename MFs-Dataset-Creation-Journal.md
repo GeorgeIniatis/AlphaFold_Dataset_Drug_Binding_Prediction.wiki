@@ -4,7 +4,7 @@
 * Kept only F1 from AlphaFold. Left with **19966 Proteins**
 * Retrieved all the protein accession numbers and sequences
 * Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each protein
-* Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein. Dataset size: **11222 Proteins**
+* Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein. . Dataset size: **11222 Proteins**
 * Extracted amino acid embeddings from [UniProt](https://www.uniprot.org/help/embeddings) (Converted to numpy array)
 * Extracted protein sequence descriptors using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library
 * Extracted protein PSSM using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library (Converted to numpy arrays)
