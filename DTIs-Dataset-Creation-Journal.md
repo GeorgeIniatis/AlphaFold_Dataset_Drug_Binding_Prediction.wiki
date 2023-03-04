@@ -22,6 +22,10 @@
 * Optimised dataframe memory usage from 8Gbs to 2Gbs
 * PCA and TSNE plots 
 
+## Problems Encountered
+* Some proteins had binding information about hundreds/thousands of drugs that would cause us to run out of memory or the operation to be timed out when loading up the json file. 
+   * Solved using a python library called [ijson](https://github.com/ICRAR/ijson) which iteratively parses through the json instead of loading everything into memory
+   * Introduced a max_number_of_interactions per protein which was set arbitrarily at 100. The DTIs were then shuffled and 100 were randomly selected.
 
 ## Drug Descriptors Extracted
 
@@ -80,8 +84,3 @@ Quasi-sequence-order | Sequence-order-coupling number
   | Quasi-sequence-order descriptors
 Pseudo-amino acid composition | Type I
   | Type II
-
-## Problems Encountered
-* Some proteins had binding information about hundreds/thousands of drugs that would cause us to run out of memory or the operation to be timed out when loading up the json file. 
-   * Solved using a python library called [ijson](https://github.com/ICRAR/ijson) which iteratively parses through the json instead of loading everything into memory
-   * Introduced a max_number_of_interactions per protein which was set arbitrarily at 100. The DTIs were then shuffled and 100 were randomly selected.
