@@ -1,21 +1,16 @@
 ## Process
 * Downloaded the human proteins from [AlphaFold](https://alphafold.ebi.ac.uk/download) (UP000005640) - **23391 Proteins**
 * Retrieved all the protein accession numbers and sequences
-* Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each protein
-* Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein. These would be used in the embedding model
 * Using these accession numbers [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were made to retrieve the protein's name
 * Removed those not found and any duplicates (Kept only F1 from AlphaFold). Left with **19966 Proteins**
 * For each protein left [PubChem API Calls](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) were used to retrieve their drug interactions. Max number of interactions per protein were set to 100. If the number of interactions exceeded that number a random selection of 100 interactions was made
 * Drug Target Interactions: **190028** , Unique Proteins: **3875**, Unique Drugs: **117585**
 * Extracted all drug descriptors available from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) for each unique drug using API calls
 * Extracted protein sequence descriptors using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library
-* Extracted contact maps from protein 3D structures using this [nanoHUB tool](https://nanohub.org/resources/contactmaps) (Converted to numpy arrays). These were then used to create our structural embeddings
-* Extracted amino acids descriptors from protein sequences using [Peptides](https://www.rdocumentation.org/packages/Peptides/versions/2.4.4) R library (Converted to numpy arrays)
-* Extracted protein PSSM using [Protr](https://cran.r-project.org/web/packages/protr/vignettes/protr.html) R library (Converted to numpy arrays)
-* Extracted amino acid embeddings from [UniProt](https://www.uniprot.org/help/embeddings) (Converted to numpy array)
+* Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each protein
 * Removed **26948** entries for missing descriptors either drug or protein ones. Dataset site after removal: **163080**
-    * **Classification Problem**: Binding DTIs: **112597**, Non-Binding DTIs: **50483**, Class imbalance roughly: **2:1**
-    * **Regression Problem (Kd)**: Binding DTIs: **5365**, Non-Binding DTIs: **15007**, Class imbalance roughly: **1:3**
+   * **Classification Problem**: Binding DTIs: **112597**, Non-Binding DTIs: **50483**, Class imbalance roughly: **2:1**
+   * **Regression Problem (Kd)**: Binding DTIs: **5365**, Non-Binding DTIs: **15007**, Class imbalance roughly: **1:3**
 * Drug Molecular Fingerprints converted to binary, prefix and padding removed, and each given a column
 * Protein Sequence UniProt embeddings each entry given a column
 * Used PCA to reduce Tripeptide Descriptors from 8000 to 2616
