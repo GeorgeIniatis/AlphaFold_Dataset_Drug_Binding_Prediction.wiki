@@ -1,7 +1,7 @@
 ## Process
 
 * Downloaded the human proteins from [AlphaFold](https://alphafold.ebi.ac.uk/download) (UP000005640) - **23391 Proteins**
-* Kept only F1 from AlphaFold. Left with **19966 Proteins**
+* Kept only F1 from AlphaFold. **Left with 19966 Proteins**
 * Retrieved all the protein accession numbers and sequences
 * Extracted protein sequence embeddings from [UniProt](https://www.uniprot.org/help/embeddings) for each protein
 * Extracted molecular function keywords using [UniProt API Calls](https://www.uniprot.org/help/programmatic_access) for each protein. **Left with: 11222 Proteins**
