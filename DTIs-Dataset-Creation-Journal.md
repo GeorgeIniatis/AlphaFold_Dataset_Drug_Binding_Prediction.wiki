@@ -24,7 +24,7 @@
 
 ## Drug Descriptors Extracted
 
-MolecularFormula | Molecular   formula.
+Descriptor| Explanation
 -- | --
 MolecularWeight | The molecular   weight is the sum of all atomic weights of the constituent atoms in a   compound, measured in g/mol. In the absence of explicit isotope labelling,   averaged natural abundance is assumed. If an atom bears an explicit isotope   label, 100% isotopic purity is assumed at this location.
 XLogP | Computationally   generated octanol-water partition coefficient or distribution   coefficient. XLogP is used as a measure of hydrophilicity or   hydrophobicity of a molecule.
