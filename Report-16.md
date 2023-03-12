@@ -1,0 +1,4 @@
+- Introduction & Background sections completed
+- Working on the Design & Implementation section
+- Question/Topics to discuss:
+   - Self-plagiarism. Reusing material from Year 4 dissertation
