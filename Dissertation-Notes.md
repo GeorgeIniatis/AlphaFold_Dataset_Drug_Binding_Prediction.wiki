@@ -1,8 +1,6 @@
-- Agreed that the problem the project is trying to solve is binary but the reality as everything in biology is much more complicated (Low & High binding etc). Problem could be interpreted as Classification, Regression or Ranking
 - Molecular docking. Possible area of future work. Not sustainable for high throughput rate which is what we are trying to accomplish. The project is trying to create a shortlist of positive matches between protein structures and drugs. This shortlist could then be used for molecular docking
 - Remember to explain all the decisions taken in the project's life cycle
 - We will likely face a large class imbalance since experiments are mainly done to find proteins and drugs that bind together and not the other way around.
-- Many-to-Many approach
 - Would be interesting to compare the feature selection for Classification & Regression. Maybe an interesting overlap emerges?
 - Remember to mention the overfitting done by KNN, DTC and RFC for Classification. Make sure to provide a reasonable explanation
 - Mention that Classification was the main focus of the project and Regression was just done as a proof of concept or an interesting experiment
