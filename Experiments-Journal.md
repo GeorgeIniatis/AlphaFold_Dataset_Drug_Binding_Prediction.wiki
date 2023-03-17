@@ -41,8 +41,8 @@ Things to consider:
 
 
 ## Output System
-- Enter human protein accession and drug cid and model (Or just our best one?)
-- Protein sequence and structure embeddings would need to be pre-calculated. Would need a csv with these pre-calculated values
-- Drug descriptors could be extracted on the spot however what if a particular descriptor is missing
+- Enter human protein accession and drug cid and model
+- Protein sequence and structure embeddings would need to be pre-calculated
+- Drug descriptors could be extracted on the spot. If a drug is missing a descriptor the prediction cannot go forward
 - System predicts if the two bind and returns a confidence score if possible
-- Should become clearer as the project matures
+- Model interpretability tools
