@@ -17,6 +17,6 @@
    - Show your results good or bad. Reach an unbiased conclusion
    - Why is our approach interesting or appropriate? Has it been used before? What are its advantages and limitations?
    - What is the novelty of our approach?
-- Trim far where possible
+- Trim fat where possible
 - Key Idea: Create and test a dataset of proteins with predictive power regarding their drug target interaction sites without needing to fully simulate them. (Taken from PRR feedback)
 - Use Grammarly and check for Plagiarism
