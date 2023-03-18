@@ -1,15 +1,6 @@
-- Molecular docking. Possible area of future work. Not sustainable for high throughput rate which is what we are trying to accomplish. The project is trying to create a shortlist of positive matches between protein structures and drugs. This shortlist could then be used for molecular docking
-- Remember to explain all the decisions taken in the project's life cycle
-- We will likely face a large class imbalance since experiments are mainly done to find proteins and drugs that bind together and not the other way around.
-- Would be interesting to compare the feature selection for Classification & Regression. Maybe an interesting overlap emerges?
-- Remember to mention the overfitting done by KNN, DTC and RFC for Classification. Make sure to provide a reasonable explanation
-- Mention that Classification was the main focus of the project and Regression was just done as a proof of concept or an interesting experiment
-- Comparison with other studies. Ideas might arise or nice comparisons
-- In these types of problem the training and test sets can never be completely independent from one another
-- Used a sample of 10,000 entries for feature selection
 - General Notes
    - Make sure everything you write has a purpose
-   - Make your arguments easy to follow for the markers
+   - Make your arguments easy to follow for the markers. Trim fat where possible
    - State your hypothesis early on and the all things you want to test
    - Keep personal stuff out of it
    - Simplify where possible
@@ -17,6 +8,7 @@
    - Show your results good or bad. Reach an unbiased conclusion
    - Why is our approach interesting or appropriate? Has it been used before? What are its advantages and limitations?
    - What is the novelty of our approach?
-- Trim fat where possible
-- Key Idea: Create and test a dataset of proteins with predictive power regarding their drug target interaction sites without needing to fully simulate them. (Taken from PRR feedback)
-- Use Grammarly and check for Plagiarism
+   - Remember to explain all the decisions taken in the project's life cycle
+   - Comparison with other studies. Ideas might arise or nice comparisons
+   - Check for plagiarism including self-plagiarism
+   - Use Grammarly 
