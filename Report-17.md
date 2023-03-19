@@ -1,0 +1,3 @@
+- Draft ready
+- Checked for plagiarism, including self-plagiarism
+- Streamlit app now has access to more resources
