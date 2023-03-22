@@ -1,3 +1,3 @@
 - Draft ready
 - Checked for plagiarism, including self-plagiarism
-- Streamlit app now has access to more resources which should solve any problems with the bigger problems
+- Streamlit app now has access to more resources which should solve any problems with the bigger models
