@@ -1,5 +1,6 @@
-Working on the improvements of the paper
-Questions/Topics to discuss:
+- Introduction section improved
+- Design & Implementation sections turned into Methods section
+- Questions/Topics to discuss:
    - Background section restructure
    - Results section additions (Meaning of results)
    - R2 can be negative according to the Scikit-Learn documentation. Not always the square
