@@ -11,6 +11,5 @@
    - PCA or TSNE Of the embeddings
    - Error Analysis. Any particular class or protein that models are consistently good or bad at predicting (Model Bias)
 
-
-
 ## Action Plan
+- Work on the improvements
